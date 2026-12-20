@@ -371,3 +371,11 @@
 .guide-card-icon{display:inline-grid;place-items:center;flex:0 0 35px;width:35px;height:35px;border-radius:9px;color:#0d5147;background:#e6f4eb}
 .food-card .guide-card-icon{background:#f8ecd9;color:#7a491e}
 .guide-photo-futevolei-horizontal img{object-position:center 47%}
+
+/* Use the whole header as the menu's anchor so its panel stays within the viewport. */
+.redesign .nav{position:relative}
+.redesign .site-menu{position:static}
+.redesign .site-menu-panel{right:0;top:calc(100% + 6px);width:min(660px,100%);overscroll-behavior:contain}
+@media(max-width:850px){.redesign .site-menu-panel{width:min(580px,100%);max-height:min(67vh,calc(100svh - 126px))}}
+@media(max-width:600px){.redesign .site-menu-panel{width:100%;max-height:calc(100svh - 126px)}}
+.guide-index-label{flex-basis:100%;margin:0 0 2px;color:var(--forest);font-size:13px;font-weight:800}

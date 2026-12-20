@@ -826,6 +826,8 @@ const sportStripStrings = {
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], sportStripStrings[locale]);
 strings.en.ownerKiteCredit = "Photo by the RioStays host, cropped and enhanced for the guide.";
 strings.pt.ownerKiteCredit = "Foto da anfitriã do RioStays, recortada e tratada para o guia.";
+Object.assign(strings.en, {guideIndexLabel:"On this page", guideBackToIndex:"Back to guide contents ↑"});
+Object.assign(strings.pt, {guideIndexLabel:"Nesta página", guideBackToIndex:"Voltar ao índice do guia ↑"});
 const languageButton = document.querySelector("#language");
 const pageType = document.body.dataset.page;
 const siteMenu = document.querySelector("#site-menu");
@@ -833,8 +835,16 @@ const siteMenuTrigger = document.querySelector("#site-menu-trigger");
 let current = "en";
 const locationPath = value => new URL(value, location.href).pathname.replace(/index\.html$/, "");
 const titles = {
-  en:{home:"Rio Stays · Two apartments on Praia do Pepê",guide:"Local guide · Rio Stays",photos:"Apartment photos · Rio Stays"},
-  pt:{home:"Rio Stays · Dois apartamentos na Praia do Pepê",guide:"Guia local · Rio Stays",photos:"Fotos dos apartamentos · Rio Stays"}
+  "en": {
+    "home": "Apartments by Praia do Pepê, Rio de Janeiro | RioStays",
+    "guide": "Praia do Pepê and Rio travel guide | RioStays",
+    "photos": "Praia do Pepê apartment photos | RioStays"
+  },
+  "pt": {
+    "home": "Apartamentos na Praia do Pepê, Barra da Tijuca | RioStays",
+    "guide": "Guia da Praia do Pepê e do Rio de Janeiro | RioStays",
+    "photos": "Fotos dos apartamentos na Praia do Pepê | RioStays"
+  }
 };
 
 function updateWeather() {
