@@ -352,3 +352,14 @@
   .guide-photo-strip .guide-photo:first-child img{max-height:168px}
   .guide-photo-strip .guide-photo:not(:first-child) img{aspect-ratio:4/3}
 }
+
+.guide-food-photo-note{font-size:13px;color:#496862;margin:-8px 0 10px}
+.guide-photo-credits{padding:10px 0 25px;color:#496862;font-size:13px}
+.guide-photo-credits summary{width:fit-content;padding:11px 1px;cursor:pointer;color:var(--forest);font-weight:750}
+.guide-photo-credits summary:focus-visible{outline:2px solid var(--forest);outline-offset:4px}
+.guide-photo-credits p{margin:0 0 10px;line-height:1.55}
+.guide-photo-credits ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 25px}
+.guide-photo-credits li{padding-top:8px;border-top:1px solid var(--line);line-height:1.45}
+.guide-photo-credits li strong,.guide-photo-credits li span{display:block}
+.guide-photo-credits a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){.guide-photo-credits ul{grid-template-columns:1fr}}

@@ -758,6 +758,13 @@ const sightPhotoStrings = {
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], sightPhotoStrings[locale]);
 const guideExtrasStrings = {
   "en": {
+    "guideFoodPhotoDisclaimer": "Illustrative photos; they don’t show the restaurants or their dishes.",
+    "guideExtrasCaption0": "Coffee and croissant",
+    "guideExtrasAlt0": "A cup of coffee and a croissant with jam",
+    "guideExtrasCaption1": "Açaí bowl",
+    "guideExtrasAlt1": "Açaí topped with strawberries, bananas and granola",
+    "guideExtrasCaption2": "Pizza margherita",
+    "guideExtrasAlt2": "A Brazilian margherita pizza with a stuffed crust",
     "guideExtrasCaption3": "Surf at Postinho · Rio Pro 2016",
     "guideExtrasAlt3": "Miguel Pupo surfing at Postinho during the 2016 Rio Pro",
     "guideExtrasCaption4": "Praia dos Amores · Quebra-Mar",
@@ -766,6 +773,13 @@ const guideExtrasStrings = {
     "guideExtrasAlt5": "Waterside houses seen from the lagoon near Ilha da Gigóia"
   },
   "pt": {
+    "guideFoodPhotoDisclaimer": "Fotos ilustrativas: não mostram os restaurantes nem os pratos servidos neles.",
+    "guideExtrasCaption0": "Café e croissant",
+    "guideExtrasAlt0": "Xícara de café e croissant com geleia",
+    "guideExtrasCaption1": "Açaí na tigela",
+    "guideExtrasAlt1": "Açaí com morangos, bananas e granola",
+    "guideExtrasCaption2": "Pizza marguerita",
+    "guideExtrasAlt2": "Pizza marguerita brasileira com borda recheada",
     "guideExtrasCaption3": "Surfe no Postinho · Rio Pro 2016",
     "guideExtrasAlt3": "Miguel Pupo surfando no Postinho durante o Rio Pro de 2016",
     "guideExtrasCaption4": "Praia dos Amores · Quebra-Mar",
@@ -775,6 +789,11 @@ const guideExtrasStrings = {
   }
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], guideExtrasStrings[locale]);
+const guideCreditStrings = {
+  en:{guideCreditsTitle:"Photo credits",guideCreditsNote:"Photos were resized and converted to WebP; some are cropped on the page."},
+  pt:{guideCreditsTitle:"Créditos das fotos",guideCreditsNote:"As fotos foram redimensionadas e convertidas para WebP; algumas aparecem recortadas na página."}
+};
+for (const locale of ["en", "pt"]) Object.assign(strings[locale], guideCreditStrings[locale]);
 const languageButton = document.querySelector("#language");
 const pageType = document.body.dataset.page;
 const siteMenu = document.querySelector("#site-menu");

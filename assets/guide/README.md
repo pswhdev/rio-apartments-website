@@ -14,6 +14,9 @@ The images below were resized and converted to WebP. The displayed crop is set i
 - `praia-itacoatiara.webp` — [original](<https://commons.wikimedia.org/wiki/File:Praia_de_Itacoatiara_em_Niter%C3%B3i.jpg>), Brigiti Bandini, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - `prainha.webp` — [original](<https://commons.wikimedia.org/wiki/File:Prainha_vista_da_Avenida_Estado_da_Guanabara%2C_RJ.jpg>), Themium, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 - `grumari.webp` — [original](<https://commons.wikimedia.org/wiki/File:Praia.do.Grumari.Zona.Oeste.RJ.02.jpg>), Msadp06, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- `coffee-croissant.webp` — [original](<https://commons.wikimedia.org/wiki/File:Coffee-morning-breakfast-croissant_(24300690486).jpg>), Pixel.la Free Stock Photos, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+- `acai-bowl.webp` — [original](<https://commons.wikimedia.org/wiki/File:A%C3%A7ai_naTigela_1.jpg>), Marcuskuhl, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- `pizza-margherita.webp` — [original](<https://commons.wikimedia.org/wiki/File:Pizza_Margherita_com_borda_de_p%C3%A3ozinho_recheada.png>), Avelludo, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - `postinho-surf.webp` — [original](<https://commons.wikimedia.org/wiki/File:Miguel_Pupo_(2016).jpg>), Bernardo G., [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 - `quebra-mar.webp` — [original](<https://commons.wikimedia.org/wiki/File:Praia_dos_Amores_-_Rio.jpg>), VinnyWiki, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - `gigoia-boat.webp` — [original](<https://commons.wikimedia.org/wiki/File:Passeio_de_barco_na_ilha_da_Gig%C3%B3ia.jpg>), Florent Pécassou, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
