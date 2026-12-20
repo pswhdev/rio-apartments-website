@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./styles.css?v=back-to-top-2">
+<link rel="stylesheet" href="./styles.css?v=booking-surf-1">
 <script>
 (() => {
   const section = location.hash.slice(1);
@@ -17,7 +17,7 @@
   if (target) location.replace(new URL("./" + target + location.hash, location.href));
 })();
 </script>
-<script src="./script.js?v=design-4" defer></script>
+<script src="./script.js?v=booking-surf-1" defer></script>
 </head>
 <body class="redesign page-home" data-page="home">
 <a href="#main" class="skip" data-t="skipLabel">Skip to content</a>
@@ -114,9 +114,18 @@
     <div class="section-end"><a class="red-button red-outline section-return" href="#top" data-t="footerBack">Back to top ↑</a></div>
     </div>
 </section>
+<section id="booking" class="red-booking wrap" aria-labelledby="booking-heading">
+  <h2 id="booking-heading" class="red-heading" data-t="menuBooking">How to book</h2>
+  <p class="red-section-lead" data-t="bookingLead">Choose an apartment to check dates and prices. You’ll complete your reservation on Airbnb.</p>
+  <div class="booking-listings">
+    <a class="booking-listing" href="https://www.airbnb.com/h/beach-and-mountains-rio" target="_blank" rel="noopener noreferrer"><span data-t="aptOneName">Sea and Mountain View Pepe Beach Rio de Janeiro</span><span class="booking-airbnb"><span data-t="bookingCta">Check dates on Airbnb</span> <span aria-hidden="true">↗</span></span></a>
+    <a class="booking-listing" href="https://www.airbnb.com/h/pepe-mar-e-montnhas" target="_blank" rel="noopener noreferrer"><span data-t="aptTwoName">Pepe Beach with panoramic ocean and mountain views</span><span class="booking-airbnb"><span data-t="bookingCta">Check dates on Airbnb</span> <span aria-hidden="true">↗</span></span></a>
+  </div>
+  <div class="section-end"><a class="red-button red-outline section-return" href="#top" data-t="footerBack">Back to top ↑</a></div>
+</section>
 </main>
 <footer class="red-footer"><div class="wrap red-footer-inner"><div><a class="brand footer-brand" href="./index.html" aria-label="Rio Stays"><span class="brand-mark" aria-hidden="true">✳</span>rio<span>stays</span><b>.</b></a><p data-t="footerNote">Two apartments on Praia do Pepê, Rio de Janeiro.</p></div>
   <nav class="footer-links" aria-label="Rio Stays"><a href="./index.html#apartments" data-t="topApartments">Apartments</a><a href="./index.html#guest-reviews" data-t="topReviews">Reviews</a><a href="./guide.html" data-t="topGuide">Local guide</a><a href="#top" data-t="footerBack">Back to top ↑</a></nav>
-  <div class="red-footer-meta"><small id="booking" data-t="footerBooking">All stays are booked through Airbnb.</small><small>© <span id="year"></span> Rio Stays</small></div>
+  <div class="red-footer-meta"><small data-t="footerBooking">All stays are booked through Airbnb.</small><small>© <span id="year"></span> Rio Stays</small></div>
 </div></footer>
 </body></html>
