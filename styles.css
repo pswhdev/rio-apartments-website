@@ -288,3 +288,22 @@
 .city-forecast{margin-top:20px;padding-top:12px;border-top:1px solid var(--line)}
 .city-forecast summary{min-height:44px;padding:10px 0;color:var(--forest);font-size:14px;font-weight:700;cursor:pointer}
 .city-forecast summary:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+
+/* Compact beach forecast; show all three days without horizontal scrolling. */
+.pepe-weather-panel{margin:0 0 16px}
+.pepe-weather-intro{margin:5px 0 12px}
+.pepe-weather-status{margin:8px 0 13px;color:#496862;font-size:13px}
+.pepe-days{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(4px,1vw,10px)}
+.pepe-days[hidden]{display:none}
+.pepe-day{min-width:0;display:grid;justify-items:center;align-content:start;gap:4px;padding:12px 3px 11px;background:#eff7f3;border:1px solid #d5e6db;border-radius:11px;text-align:center}
+.pepe-day.is-today{background:#fff5da;border-color:#ecdcae}
+.pepe-day-name{font-weight:800;line-height:1.15;font-size:clamp(11px,1.3vw,14px);color:var(--ink)}
+.pepe-day time,.pepe-rain{color:#3f625a;font-size:clamp(10px,1vw,12px);white-space:nowrap}
+.pepe-conditions{width:34px;height:34px;margin:2px 0;color:#3c7168}
+.pepe-conditions .sun{stroke:#a26318}
+.pepe-conditions .rain{stroke:#2c6e8d}
+.pepe-temps{display:flex;align-items:baseline;justify-content:center;gap:3px;white-space:nowrap}
+.pepe-temps strong{font:700 clamp(16px,2.1vw,24px)/1 Outfit,system-ui,sans-serif;color:var(--ink)}
+.pepe-temps span{font-size:clamp(11px,1.4vw,14px);font-weight:650;color:#496862}
+.pepe-weather-panel .pepe-weather-note{font-size:11px;line-height:1.5;margin:9px 0 0;color:#496862}
+.pepe-weather-note a{text-decoration:underline;text-underline-offset:2px}
