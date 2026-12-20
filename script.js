@@ -756,6 +756,39 @@ const sightPhotoStrings = {
   }
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], sightPhotoStrings[locale]);
+const guideExtrasStrings = {
+  "en": {
+    "guideFoodPhotoDisclaimer": "Illustrative photos; they don’t show the restaurants or their dishes.",
+    "guideExtrasCaption0": "Coffee and croissant",
+    "guideExtrasAlt0": "A cup of coffee and a croissant with jam",
+    "guideExtrasCaption1": "Açaí bowl",
+    "guideExtrasAlt1": "Açaí topped with strawberries, bananas and granola",
+    "guideExtrasCaption2": "Pizza margherita",
+    "guideExtrasAlt2": "A Brazilian margherita pizza with a stuffed crust",
+    "guideExtrasCaption3": "Surf at Postinho · Rio Pro 2016",
+    "guideExtrasAlt3": "Miguel Pupo surfing at Postinho during the 2016 Rio Pro",
+    "guideExtrasCaption4": "Praia dos Amores · Quebra-Mar",
+    "guideExtrasAlt4": "Turquoise water by Quebra-Mar at Praia dos Amores",
+    "guideExtrasCaption5": "On the water at Ilha da Gigóia",
+    "guideExtrasAlt5": "Waterside houses seen from the lagoon near Ilha da Gigóia"
+  },
+  "pt": {
+    "guideFoodPhotoDisclaimer": "Fotos ilustrativas: não mostram os restaurantes nem os pratos servidos neles.",
+    "guideExtrasCaption0": "Café e croissant",
+    "guideExtrasAlt0": "Xícara de café e croissant com geleia",
+    "guideExtrasCaption1": "Açaí na tigela",
+    "guideExtrasAlt1": "Açaí com morangos, bananas e granola",
+    "guideExtrasCaption2": "Pizza marguerita",
+    "guideExtrasAlt2": "Pizza marguerita brasileira com borda recheada",
+    "guideExtrasCaption3": "Surfe no Postinho · Rio Pro 2016",
+    "guideExtrasAlt3": "Miguel Pupo surfando no Postinho durante o Rio Pro de 2016",
+    "guideExtrasCaption4": "Praia dos Amores · Quebra-Mar",
+    "guideExtrasAlt4": "Água turquesa junto ao Quebra-Mar, na Praia dos Amores",
+    "guideExtrasCaption5": "Passeio pela lagoa da Ilha da Gigóia",
+    "guideExtrasAlt5": "Casas à beira d’água vistas da lagoa perto da Ilha da Gigóia"
+  }
+};
+for (const locale of ["en", "pt"]) Object.assign(strings[locale], guideExtrasStrings[locale]);
 const languageButton = document.querySelector("#language");
 const pageType = document.body.dataset.page;
 const siteMenu = document.querySelector("#site-menu");

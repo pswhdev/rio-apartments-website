@@ -338,3 +338,18 @@
 .coastal-photo-pair .guide-photo figcaption a{font-weight:500}
 .coastal-beach-label{display:block;color:var(--ink);font-size:13px;font-weight:800}
 @media(max-width:480px){.coastal-photo-pair .guide-photo img{aspect-ratio:4/3}}
+
+/* Three contextual photos per section, separate from venue and operator cards. */
+.guide-photo-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 25px}
+.guide-photo-strip .guide-photo{margin:0;min-width:0}
+.guide-photo-strip .guide-photo img{aspect-ratio:16/9}
+.guide-photo-strip .guide-photo figcaption{text-align:left}
+.local-photo-label{display:block;color:var(--ink);font-size:13px;font-weight:800;margin-bottom:1px}
+.guide-food-photo-note{font-size:13px;color:#496862;margin:-8px 0 10px}
+.guide-photo-postinho-surf img{object-position:center 42%}
+@media(max-width:570px){
+  .guide-photo-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 10px}
+  .guide-photo-strip .guide-photo:first-child{grid-column:1 / -1}
+  .guide-photo-strip .guide-photo:first-child img{max-height:168px}
+  .guide-photo-strip .guide-photo:not(:first-child) img{aspect-ratio:4/3}
+}
