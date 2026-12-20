@@ -811,19 +811,21 @@ const moreApartmentPhotoStrings = {
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], moreApartmentPhotoStrings[locale]);
 const sportStripStrings = {
   "en": {
-    "sportStripAlt0": "Kitesurfers with colourful kites on blue water",
-    "sportStripCredit0": "Kitesurfing in Cabo Frio, Rio de Janeiro state",
-    "sportStripAlt1": "A footvolley player kicking the ball above the net",
+    "sportStripAlt0": "Colourful kites over the sea at Praia do Pepê",
+    "sportStripCredit0": "Kitesurfing at Praia do Pepê",
+    "sportStripAlt1": "Footvolley player controlling the ball on a beach court in daylight",
     "sportStripCredit1": "Footvolley practice on a beach court in Rio de Janeiro"
   },
   "pt": {
-    "sportStripAlt0": "Praticantes de kitesurfe com pipas coloridas sobre a água",
-    "sportStripCredit0": "Kitesurfe em Cabo Frio, no estado do Rio de Janeiro",
-    "sportStripAlt1": "Jogador de futevôlei chutando a bola acima da rede",
+    "sportStripAlt0": "Pipas coloridas de kitesurfe sobre o mar da Praia do Pepê",
+    "sportStripCredit0": "Kitesurfe na Praia do Pepê",
+    "sportStripAlt1": "Jogador de futevôlei dominando a bola numa quadra de areia durante o dia",
     "sportStripCredit1": "Treino de futevôlei na areia no Rio de Janeiro"
   }
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], sportStripStrings[locale]);
+strings.en.ownerKiteCredit = "Photo by the RioStays host, cropped and enhanced for the guide.";
+strings.pt.ownerKiteCredit = "Foto da anfitriã do RioStays, recortada e tratada para o guia.";
 const languageButton = document.querySelector("#language");
 const pageType = document.body.dataset.page;
 const siteMenu = document.querySelector("#site-menu");
