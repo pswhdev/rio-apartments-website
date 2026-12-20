@@ -794,6 +794,37 @@ const guideCreditStrings = {
   pt:{guideCreditsTitle:"Créditos das fotos",guideCreditsNote:"As fotos foram redimensionadas e convertidas para WebP; algumas aparecem recortadas na página."}
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], guideCreditStrings[locale]);
+const moreApartmentPhotoStrings = {
+  "en": {
+    "BeachKitchenCaption": "Full kitchen",
+    "BeachKitchenAlt": "Bright kitchen with a full-size fridge, oven and counter space",
+    "BeachBathCaption": "Bathroom",
+    "BeachBathAlt": "Bathroom with a glass walk-in shower and a wide vanity",
+    "BeachSofaCaption": "Sofa bed set up",
+    "BeachSofaAlt": "The sofa bed set up in the living room",
+    "PepeDiningCaption": "Indoor dining area",
+    "PepeDiningAlt": "Wooden dining table and chairs inside the apartment",
+    "PepeBathCaption": "Bathroom",
+    "PepeBathAlt": "Bathroom with a glass shower and a green vanity",
+    "PepeKitchenDuskCaption": "Kitchen at dusk",
+    "PepeKitchenDuskAlt": "Kitchen counters and windows lit by the evening light"
+  },
+  "pt": {
+    "BeachKitchenCaption": "Cozinha completa",
+    "BeachKitchenAlt": "Cozinha iluminada com geladeira, forno e bancada",
+    "BeachBathCaption": "Banheiro",
+    "BeachBathAlt": "Banheiro com box de vidro e bancada ampla",
+    "BeachSofaCaption": "Sofá-cama montado",
+    "BeachSofaAlt": "Sofá-cama aberto e arrumado na sala",
+    "PepeDiningCaption": "Sala de jantar",
+    "PepeDiningAlt": "Mesa e cadeiras de madeira na sala de jantar",
+    "PepeBathCaption": "Banheiro",
+    "PepeBathAlt": "Banheiro com box de vidro e bancada verde",
+    "PepeKitchenDuskCaption": "Cozinha ao entardecer",
+    "PepeKitchenDuskAlt": "Bancadas e janelas da cozinha iluminadas pela luz do entardecer"
+  }
+};
+for (const locale of ["en", "pt"]) Object.assign(strings[locale], moreApartmentPhotoStrings[locale]);
 const languageButton = document.querySelector("#language");
 const pageType = document.body.dataset.page;
 const siteMenu = document.querySelector("#site-menu");
