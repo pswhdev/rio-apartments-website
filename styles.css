@@ -284,7 +284,11 @@
 .section-return:focus-visible{outline-color:var(--forest)}
 
 /* Fragment targets keep keyboard position without outlining an entire section. */
-.redesign #guide-links:focus,.redesign #top[tabindex="-1"]:focus{outline:none}
+/* Keep keyboard focus clear without outlining whole sections on pointer jumps. */
+.redesign :is(main,section,nav)[tabindex="-1"]:focus{outline:none}
+.redesign :is(a[href],button,summary,[role="button"]):focus:not(:focus-visible){outline:none}
+.redesign :where(a[href],button,summary,[role="button"]):focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+.redesign :is(h1,h2,h3)[tabindex="-1"]:focus-visible{text-decoration:underline;text-decoration-color:var(--forest);text-underline-offset:.18em;outline:none}
 .city-forecast{margin-top:20px;padding-top:12px;border-top:1px solid var(--line)}
 .city-forecast summary{min-height:44px;padding:10px 0;color:var(--forest);font-size:14px;font-weight:700;cursor:pointer}
 .city-forecast summary:focus-visible{outline:2px solid var(--forest);outline-offset:3px}

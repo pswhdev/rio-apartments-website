@@ -367,7 +367,7 @@ const extraPlaceStrings={
     "extraMocellinLoc": "AV. ARMANDO LOMBARDI, 1010",
     "extraMocellinTitle": "Mocellin Steakhouse",
     "extraMocellinTip": "A Brazilian steakhouse for a full sit-down lunch or dinner.",
-    "extraMocellinLink": "Riotur · location and hours ↗",
+    "extraMocellinLink": "Mocellin Steak · location and hours ↗",
     "extraGurumeLoc": "RIO DESIGN BARRA · AV. DAS AMÉRICAS, 7777",
     "extraGurumeTitle": "Gurumê",
     "extraGurumeTip": "Contemporary Japanese food and sushi at Rio Design Barra, beyond Jardim Oceânico.",
@@ -418,7 +418,7 @@ const extraPlaceStrings={
     "extraMocellinLoc": "AV. ARMANDO LOMBARDI, 1010",
     "extraMocellinTitle": "Mocellin Steakhouse",
     "extraMocellinTip": "Churrascaria para quem quer sentar com calma para almoçar ou jantar.",
-    "extraMocellinLink": "Riotur · endereço e horários ↗",
+    "extraMocellinLink": "Mocellin Steak · endereço e horários ↗",
     "extraGurumeLoc": "RIO DESIGN BARRA · AV. DAS AMÉRICAS, 7777",
     "extraGurumeTitle": "Gurumê",
     "extraGurumeTip": "Comida japonesa contemporânea e sushi no Rio Design Barra, fora do Jardim Oceânico.",
@@ -893,7 +893,8 @@ for (const link of menuLinks) {
   link.addEventListener("click", (event) => {
     if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
     closeSiteMenu();
-    if (locationPath(link.href) !== locationPath(location.href) || !link.hash) return;
+    // Pointer jumps use the browser's fragment scroll; keyboard activation keeps a reading position.
+    if (event.detail !== 0 || locationPath(link.href) !== locationPath(location.href) || !link.hash) return;
     requestAnimationFrame(() => {
       const area = document.getElementById(link.hash.slice(1));
       const heading = area?.querySelector("h1, h2, h3") || area;
