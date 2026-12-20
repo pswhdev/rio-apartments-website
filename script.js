@@ -766,11 +766,7 @@ const guideExtrasStrings = {
     "guideExtrasCaption2": "Pizza margherita",
     "guideExtrasAlt2": "A Brazilian margherita pizza with a stuffed crust",
     "guideExtrasCaption3": "Surf at Postinho · Rio Pro 2016",
-    "guideExtrasAlt3": "Miguel Pupo surfing at Postinho during the 2016 Rio Pro",
-    "guideExtrasCaption4": "Praia dos Amores · Quebra-Mar",
-    "guideExtrasAlt4": "Turquoise water by Quebra-Mar at Praia dos Amores",
-    "guideExtrasCaption5": "On the water at Ilha da Gigóia",
-    "guideExtrasAlt5": "Waterside houses seen from the lagoon near Ilha da Gigóia"
+    "guideExtrasAlt3": "Miguel Pupo surfing at Postinho during the 2016 Rio Pro"
   },
   "pt": {
     "guideFoodPhotoDisclaimer": "Fotos ilustrativas: não mostram os restaurantes nem os pratos servidos neles.",
@@ -781,11 +777,7 @@ const guideExtrasStrings = {
     "guideExtrasCaption2": "Pizza marguerita",
     "guideExtrasAlt2": "Pizza marguerita brasileira com borda recheada",
     "guideExtrasCaption3": "Surfe no Postinho · Rio Pro 2016",
-    "guideExtrasAlt3": "Miguel Pupo surfando no Postinho durante o Rio Pro de 2016",
-    "guideExtrasCaption4": "Praia dos Amores · Quebra-Mar",
-    "guideExtrasAlt4": "Água turquesa junto ao Quebra-Mar, na Praia dos Amores",
-    "guideExtrasCaption5": "Passeio pela lagoa da Ilha da Gigóia",
-    "guideExtrasAlt5": "Casas à beira d’água vistas da lagoa perto da Ilha da Gigóia"
+    "guideExtrasAlt3": "Miguel Pupo surfando no Postinho durante o Rio Pro de 2016"
   }
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], guideExtrasStrings[locale]);

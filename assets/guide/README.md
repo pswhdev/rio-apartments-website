@@ -18,5 +18,3 @@ The images below were resized and converted to WebP. The displayed crop is set i
 - `acai-bowl.webp` — [original](<https://commons.wikimedia.org/wiki/File:A%C3%A7ai_naTigela_1.jpg>), Marcuskuhl, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - `pizza-margherita.webp` — [original](<https://commons.wikimedia.org/wiki/File:Pizza_Margherita_com_borda_de_p%C3%A3ozinho_recheada.png>), Avelludo, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - `postinho-surf.webp` — [original](<https://commons.wikimedia.org/wiki/File:Miguel_Pupo_(2016).jpg>), Bernardo G., [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
-- `quebra-mar.webp` — [original](<https://commons.wikimedia.org/wiki/File:Praia_dos_Amores_-_Rio.jpg>), VinnyWiki, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- `gigoia-boat.webp` — [original](<https://commons.wikimedia.org/wiki/File:Passeio_de_barco_na_ilha_da_Gig%C3%B3ia.jpg>), Florent Pécassou, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
