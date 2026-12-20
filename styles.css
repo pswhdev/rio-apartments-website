@@ -62,3 +62,11 @@
 .local-market{border-left-color:var(--forest)}
 .local-market .inline-link{display:inline-block;margin-top:12px}
 @media(max-width:620px){.local-extras{grid-template-columns:1fr}}
+
+/* Practical transport for Rio guests */
+.transport-section{scroll-margin-top:82px;padding:clamp(54px,8vw,95px) 0;background:#eaf3ed}
+.transport-grid .local-card h3{margin-top:0}
+.transport-grid .transport-metro{border-left:4px solid var(--forest)}
+.transport-links{list-style:none;padding:0;margin:auto 0 0;display:grid;gap:8px;line-height:1.55}
+.transport-links a{color:var(--forest);font-weight:750;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.transport-links a:focus-visible{outline:2px solid var(--forest);outline-offset:3px}

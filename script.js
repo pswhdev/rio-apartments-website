@@ -81,6 +81,51 @@ for (const locale of ["en", "pt"]) Object.assign(strings[locale], neighbourhoodS
     "marketLink": "Veja o Zona Sul no mapa ↗"
   }
 })[locale]);
+const transportStrings={
+  "en": {
+    "transIntro": "Getting around Rio ↗",
+    "transKicker": "FROM JARDIM OCEÂNICO",
+    "transTitle": "Getting around Rio",
+    "transLead": "For most trips from the apartments to the South Zone, start at Jardim Oceânico metro station. For luggage or an airport transfer, a taxi can be simpler.",
+    "transMetro": "Metro: from Barra to the South Zone",
+    "transMetroTip": "Take Line 4 from Jardim Oceânico towards São Conrado, Leblon and Ipanema. General Osório is a handy stop for Ipanema and Arpoador. For Copacabana or the city centre, check the Line 1/4 route on the map.",
+    "transMetroExit": "Exit B (Mar) is on the beach side of the station. Exit C connects to the BRT.",
+    "transStation": "Jardim Oceânico station and hours ↗",
+    "transMap": "MetrôRio network map (PDF) ↗",
+    "transPay": "How to pay for the metro",
+    "transPayTip": "Tap an eligible contactless Visa, Mastercard or Elo card, or a phone with a compatible card. You can also buy a single-ride ticket at the station. If you plan to transfer between the metro and BRT at Jardim Oceânico, check the Jaé card rules before paying.",
+    "transFares": "MetrôRio fares and payment options ↗",
+    "transBrt": "BRT, buses and VLT",
+    "transBrtTip": "The BRT runs on dedicated bus corridors and connects Jardim Oceânico to other parts of Barra and the west of Rio. Jaé is the city’s fare system for municipal buses, BRT and the VLT tram. The VLT is useful for short trips in the city centre and the port area.",
+    "transJae": "Jaé and transfer rules ↗",
+    "transVlt": "VLT routes ↗",
+    "transTaxi": "Taxis and airport transfers",
+    "transTaxiTip": "In the city, you can request a licensed taxi through the city’s TAXI.RIO app. If you’re arriving at Galeão, follow the signs to the official taxi rank or use an authorised taxi counter inside the terminal. Guests can ask us for local driver recommendations.",
+    "transAirportTaxi": "Galeão: taxis and pick-up locations ↗"
+  },
+  "pt": {
+    "transIntro": "Como se locomover no Rio ↗",
+    "transKicker": "SAINDO DO JARDIM OCEÂNICO",
+    "transTitle": "Como se locomover no Rio",
+    "transLead": "Para ir dos apartamentos à Zona Sul, normalmente vale começar pelo metrô Jardim Oceânico. Com malas ou na chegada do aeroporto, o táxi pode ser mais prático.",
+    "transMetro": "Metrô: da Barra à Zona Sul",
+    "transMetroTip": "Embarque na Linha 4 no Jardim Oceânico em direção a São Conrado, Leblon e Ipanema. General Osório é uma boa estação para ir a Ipanema e ao Arpoador. Para Copacabana ou o Centro, consulte o trajeto da Linha 1/4 no mapa.",
+    "transMetroExit": "O acesso B (Mar) fica do lado da praia. O acesso C dá acesso ao BRT.",
+    "transStation": "Estação Jardim Oceânico e horários ↗",
+    "transMap": "Mapa da rede do MetrôRio (PDF) ↗",
+    "transPay": "Como pagar o metrô",
+    "transPayTip": "Aproxime na catraca um cartão Visa, Mastercard ou Elo habilitado, ou um celular com cartão compatível. Também dá para comprar um bilhete unitário na estação. Se for fazer integração entre metrô e BRT no Jardim Oceânico, confira as regras do cartão Jaé antes de pagar.",
+    "transFares": "Tarifas e meios de pagamento do MetrôRio ↗",
+    "transBrt": "BRT, ônibus e VLT",
+    "transBrtTip": "O BRT circula em corredores exclusivos e liga o Jardim Oceânico a outras partes da Barra e da Zona Oeste. O Jaé é o sistema de pagamento dos ônibus municipais, do BRT e do VLT. O VLT é útil para trajetos curtos no Centro e na região portuária.",
+    "transJae": "Jaé e regras de integração ↗",
+    "transVlt": "Linhas do VLT ↗",
+    "transTaxi": "Táxis e aeroportos",
+    "transTaxiTip": "Na cidade, dá para chamar um táxi licenciado pelo aplicativo TAXI.RIO da Prefeitura. Se chegar pelo Galeão, siga a sinalização para o ponto oficial de táxi ou procure um balcão credenciado no terminal. Hóspedes podem pedir indicações de motoristas locais.",
+    "transAirportTaxi": "Galeão: táxis e locais de embarque ↗"
+  }
+};
+for (const locale of ["en", "pt"]) Object.assign(strings[locale], transportStrings[locale]);
 const languageButton=document.querySelector("#language");let current="en";
 function applyLanguage(lang){current=lang==="pt"?"pt":"en";document.documentElement.lang=current==="pt"?"pt-BR":"en";for(const node of document.querySelectorAll("[data-t]")){const value=strings[current][node.dataset.t];if(value)node.textContent=value;}for(const node of document.querySelectorAll("[data-html]")){const value=strings[current][node.dataset.html];if(value)node.innerHTML=value;}document.querySelector("#language-label").textContent=current==="pt"?"EN":"PT";languageButton.setAttribute("aria-label",current==="pt"?"Switch to English":"Mudar para português");document.title=current==="pt"?"Rio Stays — Apartamentos por temporada no Rio de Janeiro":"Rio Stays — Your place in Rio de Janeiro";try{localStorage.setItem("rioLanguage",current)}catch{}}
 languageButton.addEventListener("click",()=>applyLanguage(current==="en"?"pt":"en"));document.querySelector("#year").textContent=new Date().getFullYear();let lang="en";try{lang=localStorage.getItem("rioLanguage")||(navigator.language.toLowerCase().startsWith("pt")?"pt":"en")}catch{lang=navigator.language.toLowerCase().startsWith("pt")?"pt":"en"}applyLanguage(lang);
