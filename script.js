@@ -508,130 +508,237 @@ const fullMenuStrings={
   }
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], fullMenuStrings[locale]);
-const languageButton=document.querySelector("#language");let current="en";
-function applyLanguage(lang){current=lang==="pt"?"pt":"en";document.documentElement.lang=current==="pt"?"pt-BR":"en";for(const node of document.querySelectorAll("[data-t]")){const value=strings[current][node.dataset.t];if(value)node.textContent=value;}for(const node of document.querySelectorAll("[data-html]")){const value=strings[current][node.dataset.html];if(value)node.innerHTML=value;}document.querySelector(".local-jump-nav").setAttribute("aria-label",strings[current].jumpNavLabel);document.querySelector("header nav").setAttribute("aria-label",strings[current].topNavLabel);document.querySelector("#site-menu-panel").setAttribute("aria-label",strings[current].fullMenuLabel);document.querySelector("#language-label").textContent=current==="pt"?"EN":"PT";languageButton.setAttribute("aria-label",current==="pt"?"Switch to English":"Mudar para português");document.title=current==="pt"?"Rio Stays — Apartamentos por temporada no Rio de Janeiro":"Rio Stays — Your place in Rio de Janeiro";try{localStorage.setItem("rioLanguage",current)}catch{}}
-languageButton.addEventListener("click",()=>applyLanguage(current==="en"?"pt":"en"));document.querySelector("#year").textContent=new Date().getFullYear();let lang="en";try{lang=localStorage.getItem("rioLanguage")||(navigator.language.toLowerCase().startsWith("pt")?"pt":"en")}catch{lang=navigator.language.toLowerCase().startsWith("pt")?"pt":"en"}applyLanguage(lang);
 
-/* Keep the preview functional while prepared photo assets are being uploaded. */
-document.querySelectorAll("img[data-image-fallback]").forEach((img)=>{
-  img.addEventListener("error",()=>{
-    const fallback=img.dataset.imageFallback;
-    if(fallback && img.src!==fallback){
-      img.removeAttribute("data-image-fallback");
-      img.src=fallback;
-      img.alt="Temporary illustrative image; actual property photo is awaiting upload";
-    }
-  });
-});
-
-
-/* Accessible full-size apartment photo galleries for both properties. */
-const lightbox=document.querySelector("#photo-lightbox");
-const fullImage=document.querySelector("#lightbox-image");
-const lightboxCaption=document.querySelector("#lightbox-caption");
-const lightboxCounter=document.querySelector("#lightbox-counter");
-let activeGallery=[];
-let activePhoto=0;
-let priorFocus=null;
-function showPhoto(index){
-  if(!activeGallery.length)return;
-  activePhoto=(index+activeGallery.length)%activeGallery.length;
-  const source=activeGallery[activePhoto];
-  fullImage.src=source.currentSrc||source.src;
-  fullImage.alt=source.alt;
-  lightboxCaption.textContent=source.closest("figure").querySelector("figcaption")?.textContent||source.alt;
-  lightboxCounter.textContent=`${activePhoto+1} / ${activeGallery.length}`;
-}
-function openPhoto(gallery,index){
-  priorFocus=document.activeElement;
-  activeGallery=gallery;
-  showPhoto(index);
-  if(typeof lightbox.showModal==="function"){lightbox.showModal();}
-  else{lightbox.setAttribute("open","");}
-  lightbox.querySelector(".lightbox-close").focus();
-}
-function closePhoto(){
-  if(typeof lightbox.close==="function")lightbox.close();
-  else lightbox.removeAttribute("open");
-  if(priorFocus && typeof priorFocus.focus==="function")priorFocus.focus();
-}
-document.querySelectorAll(".apartment-gallery").forEach(gallery=>{
-  const images=[...gallery.querySelectorAll("img")];
-  images.forEach((img,index)=>{
-    const fig=img.closest("figure");
-    fig.setAttribute("tabindex","0");
-    fig.setAttribute("role","button");
-    fig.setAttribute("aria-label",`Open photo ${index+1} of ${images.length}: ${img.alt}`);
-    fig.addEventListener("click",()=>openPhoto(images,index));
-    fig.addEventListener("keydown",event=>{
-      if(event.key==="Enter"||event.key===" "){event.preventDefault();openPhoto(images,index);}
-    });
-  });
-});
-lightbox.querySelector(".lightbox-close").addEventListener("click",closePhoto);
-lightbox.querySelector(".lightbox-prev").addEventListener("click",()=>showPhoto(activePhoto-1));
-lightbox.querySelector(".lightbox-next").addEventListener("click",()=>showPhoto(activePhoto+1));
-lightbox.addEventListener("click",event=>{if(event.target===lightbox)closePhoto();});
-lightbox.addEventListener("keydown",event=>{
-  if(event.key==="ArrowRight"){event.preventDefault();showPhoto(activePhoto+1);}
-  if(event.key==="ArrowLeft"){event.preventDefault();showPhoto(activePhoto-1);}
-});
-
-/* Keep the current destination visible in the site navigation. */
-const sectionNavLinks = document.querySelectorAll(".nav-middle a");
-function markNavDestination() {
-  const subsectionParents = {
-    "#local-guide-stops": "#rio",
-    "#sports": "#rio",
-    "#food": "#rio",
-    "#shopping": "#rio",
-    "#day-planner": "#rio",
-    "#sights": "#rio",
-    "#beach-gallery": "#apartments",
-    "#pepe-gallery": "#apartments",
-    "#guest-reviews": "#apartments",
-    "#booking": "#apartments"
-  };
-  const hash = window.location.hash;
-  const destination = subsectionParents[hash] || hash;
-  for (const link of sectionNavLinks) {
-    if (link.getAttribute("href") === destination) link.setAttribute("aria-current", "location");
-    else link.removeAttribute("aria-current");
+const redesignStrings = {
+  "en": {
+    "homeKicker": "JARDIM OCEÂNICO · RIO DE JANEIRO",
+    "homeHeadline": "Two stays by <em>Praia do Pepê.</em>",
+    "homeLead": "Wake up to sea and mountain views in one of our two apartments facing Praia do Pepê, in Barra da Tijuca.",
+    "homeExplore": "Compare the apartments ↓",
+    "homeMeta": "Two private apartments · Book on Airbnb",
+    "homeHeroCaption": "Praia do Pepê seen from the apartment",
+    "homeImageAlt": "Beach and mountain views from the apartment terrace",
+    "homesKicker": "CHOOSE YOUR APARTMENT",
+    "homesTitle": "Find your place by the beach",
+    "homesLead": "Both are by Posto 2, with a full kitchen, space for up to four guests and a balcony overlooking the coast.",
+    "aptOneLabel": "BEACH & MOUNTAIN VIEWS",
+    "aptOneDesc": "A wraparound terrace with room for breakfast outdoors and a view from the beach to Pedra da Gávea.",
+    "aptTwoLabel": "RENOVATED INTERIORS",
+    "aptTwoDesc": "A renovated apartment with an open-plan living area and a balcony looking out over the sea and mountains.",
+    "aptOneAlt": "Terrace seating and mountain views",
+    "aptTwoAlt": "Terrace with dining table and mountain views",
+    "featGuests": "Up to 4 guests",
+    "featBed": "1 bedroom",
+    "featKitchen": "Full kitchen",
+    "stayBook": "Check dates on Airbnb ↗",
+    "stayPhotos": "View photos",
+    "topApartments": "Apartments",
+    "topReviews": "Reviews",
+    "topGuide": "Local guide",
+    "topSeeApartments": "Explore the apartments",
+    "guideTeaserKicker": "WHEN YOU’RE READY TO EXPLORE",
+    "guideTeaserTitle": "Get to know the neighbourhood",
+    "guideTeaserBody": "Find our picks for food, beach activities, transport and day trips in one place.",
+    "guideTeaserLink": "Open the local guide ↗",
+    "guideTeaserAlt": "View of the Rio waterfront from the apartment terrace",
+    "footerNote": "Two apartments on Praia do Pepê, Rio de Janeiro.",
+    "footerBooking": "All stays are booked through Airbnb.",
+    "footerBack": "Back to top ↑",
+    "guideOpenKicker": "JARDIM OCEÂNICO & BEYOND",
+    "guideOpenTitle": "Your local guide",
+    "guideOpenLead": "Plan a day on the beach, find somewhere to eat or work out how to get across town. Start with the section you need.",
+    "backToStays": "← Back to the apartments",
+    "photosOpenKicker": "A CLOSER LOOK",
+    "photosOpenTitle": "The apartments in photos",
+    "photosOpenLead": "Choose a gallery below. Select any photo to enlarge it and browse the room.",
+    "photosLabelOne": "Sea and Mountain View Pepe Beach Rio de Janeiro",
+    "photosLabelTwo": "Pepe Beach with panoramic ocean and mountain views",
+    "galleryOneTitle": "Sea and Mountain View Pepe Beach Rio de Janeiro",
+    "galleryTwoTitle": "Pepe Beach with panoramic ocean and mountain views",
+    "galleryOneBody": "See the rooms, the terrace and the view of the coastline.",
+    "galleryTwoBody": "See the renovated interiors and the view from the balcony.",
+    "galleryHint": "Select a photo to enlarge it.",
+    "galleryLabel": "Apartment photo viewer",
+    "galleryClose": "Close photo viewer",
+    "galleryPrev": "Previous photo",
+    "galleryNext": "Next photo",
+    "skipLabel": "Skip to content",
+    "topNavLabel": "Main navigation",
+    "album0cap0": "Mountain views",
+    "album0cap1": "Terrace lounge",
+    "album0cap2": "Living and dining",
+    "album0cap3": "Bedroom",
+    "album0cap4": "Terrace",
+    "album0cap5": "Outdoor seating",
+    "album0cap6": "Indoor–outdoor living",
+    "album0cap7": "Balcony dining",
+    "album0cap8": "Coastal panorama",
+    "album0cap9": "Sunset",
+    "album1cap0": "Mountain-view terrace",
+    "album1cap1": "Bright living room",
+    "album1cap2": "Bedroom with balcony view",
+    "album1cap3": "Terrace dining",
+    "album1cap4": "Outdoor lounge",
+    "album1cap5": "Modern kitchen",
+    "album1cap6": "Breakfast with sea view",
+    "album1cap7": "Ocean panorama",
+    "album1cap8": "Swimming pool",
+    "album1cap9": "Living space",
+    "ratingsKicker": "GUEST RATINGS",
+    "ratingsTitle": "Guest ratings on Airbnb",
+    "ratingsLead": "Read the original guest reviews on each Airbnb listing.",
+    "ratingsSee": "Read on Airbnb ↗",
+    "aptOneName": "Sea and Mountain View Pepe Beach Rio de Janeiro",
+    "aptTwoName": "Pepe Beach with panoramic ocean and mountain views",
+    "menuBeachGallery": "Photos: Sea and Mountain View Pepe Beach Rio de Janeiro",
+    "menuPepeGallery": "Photos: Pepe Beach with panoramic ocean and mountain views",
+    "galleryAirbnbBeach": "View listing on Airbnb ↗",
+    "galleryAirbnbPepe": "View listing on Airbnb ↗"
+  },
+  "pt": {
+    "homeKicker": "JARDIM OCEÂNICO · RIO DE JANEIRO",
+    "homeHeadline": "Dois refúgios na <em>Praia do Pepê.</em>",
+    "homeLead": "Acorde com vista para o mar e as montanhas em um dos nossos dois apartamentos de frente para a Praia do Pepê, na Barra da Tijuca.",
+    "homeExplore": "Compare os apartamentos ↓",
+    "homeMeta": "Dois apartamentos inteiros · Reservas pelo Airbnb",
+    "homeHeroCaption": "Vista da Praia do Pepê a partir do apartamento",
+    "homeImageAlt": "Vista da praia e das montanhas a partir da varanda",
+    "homesKicker": "ESCOLHA SEU APARTAMENTO",
+    "homesTitle": "Encontre seu lugar à beira-mar",
+    "homesLead": "Os dois ficam na altura do Posto 2, têm cozinha completa, acomodam até quatro pessoas e contam com varanda com vista para a orla.",
+    "aptOneLabel": "VISTA PARA O MAR E AS MONTANHAS",
+    "aptOneDesc": "Uma varanda que contorna o apartamento, com espaço para tomar café ao ar livre e vista da praia até a Pedra da Gávea.",
+    "aptTwoLabel": "INTERIORES RENOVADOS",
+    "aptTwoDesc": "Apartamento renovado, com sala integrada e varanda com vista para o mar e as montanhas.",
+    "aptOneAlt": "Varanda com área de descanso e vista para as montanhas",
+    "aptTwoAlt": "Varanda com mesa e vista para as montanhas",
+    "featGuests": "Até 4 hóspedes",
+    "featBed": "1 quarto",
+    "featKitchen": "Cozinha completa",
+    "stayBook": "Consultar datas no Airbnb ↗",
+    "stayPhotos": "Ver fotos",
+    "topApartments": "Apartamentos",
+    "topReviews": "Avaliações",
+    "topGuide": "Guia local",
+    "topSeeApartments": "Conheça os apartamentos",
+    "guideTeaserKicker": "QUANDO QUISER EXPLORAR",
+    "guideTeaserTitle": "Conheça o bairro",
+    "guideTeaserBody": "Nossas indicações de onde comer, esportes na praia, transporte e passeios estão reunidas no guia local.",
+    "guideTeaserLink": "Abrir o guia local ↗",
+    "guideTeaserAlt": "Vista da orla do Rio a partir da varanda do apartamento",
+    "footerNote": "Dois apartamentos na Praia do Pepê, Rio de Janeiro.",
+    "footerBooking": "As reservas são feitas pelo Airbnb.",
+    "footerBack": "Voltar ao topo ↑",
+    "guideOpenKicker": "JARDIM OCEÂNICO E ARREDORES",
+    "guideOpenTitle": "Seu guia local",
+    "guideOpenLead": "Planeje um dia de praia, escolha onde comer ou descubra como se locomover. Vá direto à seção que você precisa.",
+    "backToStays": "← Voltar aos apartamentos",
+    "photosOpenKicker": "VEJA DE PERTO",
+    "photosOpenTitle": "Os apartamentos em fotos",
+    "photosOpenLead": "Escolha uma galeria. Clique em uma foto para ampliar e ver os detalhes.",
+    "photosLabelOne": "Barra Beach Pepê vista Mar e Montanhas",
+    "photosLabelTwo": "Praia do Pepe com vista panoramica mar e montanhas",
+    "galleryOneTitle": "Barra Beach Pepê vista Mar e Montanhas",
+    "galleryTwoTitle": "Praia do Pepe com vista panoramica mar e montanhas",
+    "galleryOneBody": "Veja os ambientes, a varanda e a vista para a orla.",
+    "galleryTwoBody": "Veja os interiores renovados e a vista a partir da varanda.",
+    "galleryHint": "Clique em uma foto para ampliar.",
+    "galleryLabel": "Visualizador de fotos do apartamento",
+    "galleryClose": "Fechar visualizador de fotos",
+    "galleryPrev": "Foto anterior",
+    "galleryNext": "Próxima foto",
+    "skipLabel": "Pular para o conteúdo",
+    "topNavLabel": "Menu principal",
+    "album0cap0": "Vista para as montanhas",
+    "album0cap1": "Sala externa na varanda",
+    "album0cap2": "Sala de estar e jantar",
+    "album0cap3": "Quarto",
+    "album0cap4": "Varanda",
+    "album0cap5": "Área de estar externa",
+    "album0cap6": "Sala integrada à varanda",
+    "album0cap7": "Mesa com vista para o mar",
+    "album0cap8": "Vista panorâmica da orla",
+    "album0cap9": "Pôr do sol",
+    "album1cap0": "Varanda com vista para as montanhas",
+    "album1cap1": "Sala de estar iluminada",
+    "album1cap2": "Quarto com vista para a varanda",
+    "album1cap3": "Mesa na varanda",
+    "album1cap4": "Área de estar externa",
+    "album1cap5": "Cozinha moderna",
+    "album1cap6": "Café da manhã com vista para o mar",
+    "album1cap7": "Vista panorâmica do mar",
+    "album1cap8": "Piscina",
+    "album1cap9": "Sala de estar",
+    "ratingsKicker": "AVALIAÇÕES DOS HÓSPEDES",
+    "ratingsTitle": "Notas dos hóspedes no Airbnb",
+    "ratingsLead": "Leia as avaliações originais no anúncio de cada apartamento.",
+    "ratingsSee": "Ler no Airbnb ↗",
+    "aptOneName": "Barra Beach Pepê vista Mar e Montanhas",
+    "aptTwoName": "Praia do Pepe com vista panoramica mar e montanhas",
+    "menuBeachGallery": "Fotos: Barra Beach Pepê vista Mar e Montanhas",
+    "menuPepeGallery": "Fotos: Praia do Pepe com vista panoramica mar e montanhas",
+    "galleryAirbnbBeach": "Ver anúncio no Airbnb ↗",
+    "galleryAirbnbPepe": "Ver anúncio no Airbnb ↗"
   }
-}
-window.addEventListener("hashchange", markNavDestination);
-markNavDestination();
+};
+for (const locale of ["en", "pt"]) Object.assign(strings[locale], redesignStrings[locale]);
 
-const rioWeather = document.querySelector("#rio-weather");
-const detailedWeather = document.querySelector("#detailed-weather");
-function updateWeatherLanguage() {
-  const language = current === "pt" ? "pt" : "en";
-  const frameUrl = "./weather.html?lang=" + language;
-  if (rioWeather.getAttribute("src") !== frameUrl) rioWeather.setAttribute("src", frameUrl);
-  rioWeather.title = strings[language].weatherFrame;
-  detailedWeather.href = "https://forecast7.com/" + language + "/n22d91n43d17/rio-de-janeiro/";
-}
-languageButton.addEventListener("click", updateWeatherLanguage);
-updateWeatherLanguage();
-
+const languageButton = document.querySelector("#language");
+const pageType = document.body.dataset.page;
 const siteMenu = document.querySelector("#site-menu");
 const siteMenuTrigger = document.querySelector("#site-menu-trigger");
-const siteMenuLinks = [...siteMenu.querySelectorAll("a[href^='#']")];
-function markFullMenuDestination() {
-  for (const link of siteMenuLinks) {
-    if (link.hash === location.hash) link.setAttribute("aria-current", "location");
-    else link.removeAttribute("aria-current");
+let current = "en";
+const locationPath = value => new URL(value, location.href).pathname.replace(/index\.html$/, "");
+const titles = {
+  en:{home:"Rio Stays · Two apartments on Praia do Pepê",guide:"Local guide · Rio Stays",photos:"Apartment photos · Rio Stays"},
+  pt:{home:"Rio Stays · Dois apartamentos na Praia do Pepê",guide:"Guia local · Rio Stays",photos:"Fotos dos apartamentos · Rio Stays"}
+};
+
+function updateWeather() {
+  const frame = document.querySelector("#rio-weather");
+  if (!frame) return;
+  const frameUrl = "./weather.html?lang=" + current;
+  if (frame.getAttribute("src") !== frameUrl) frame.setAttribute("src", frameUrl);
+  frame.title = strings[current].weatherFrame;
+  const detailed = document.querySelector("#detailed-weather");
+  if (detailed) detailed.href = "https://forecast7.com/" + current + "/n22d91n43d17/rio-de-janeiro/";
+}
+
+let photoSync = null;
+function applyLanguage(locale) {
+  current = locale === "pt" ? "pt" : "en";
+  const words = strings[current];
+  document.documentElement.lang = current === "pt" ? "pt-BR" : "en";
+  for (const [selector, prop, key] of [["[data-t]","textContent","t"],["[data-html]","innerHTML","html"],["[data-alt]","alt","alt"]]) {
+    for (const node of document.querySelectorAll(selector)) if (words[node.dataset[key]]) node[prop] = words[node.dataset[key]];
   }
+  for (const node of document.querySelectorAll("[data-aria]")) if (words[node.dataset.aria]) node.setAttribute("aria-label", words[node.dataset.aria]);
+  document.querySelector(".local-jump-nav")?.setAttribute("aria-label", words.jumpNavLabel);
+  document.querySelector("header nav")?.setAttribute("aria-label", words.topNavLabel);
+  document.querySelector("#site-menu-panel")?.setAttribute("aria-label", words.fullMenuLabel);
+  document.querySelector("#language-label").textContent = current === "pt" ? "EN" : "PT";
+  languageButton.setAttribute("aria-label", current === "pt" ? "Switch to English" : "Mudar para português");
+  document.title = titles[current][pageType] || titles[current].home;
+  try { localStorage.setItem("rioLanguage", current); } catch {}
+  updateWeather();
+  if (photoSync) photoSync();
 }
+let lang = navigator.language.toLowerCase().startsWith("pt") ? "pt" : "en";
+try { lang = localStorage.getItem("rioLanguage") || lang; } catch {}
+languageButton.addEventListener("click", () => applyLanguage(current === "en" ? "pt" : "en"));
+document.querySelector("#year").textContent = new Date().getFullYear();
+
 function closeSiteMenu(returnFocus = false) {
-  if (!siteMenu.open) return;
+  if (!siteMenu?.open) return;
   siteMenu.open = false;
-  if (returnFocus) siteMenuTrigger.focus();
+  if (returnFocus) siteMenuTrigger?.focus();
 }
-for (const link of siteMenuLinks) {
+const menuLinks = Array.from(siteMenu?.querySelectorAll(".site-menu-panel a") || []);
+for (const link of menuLinks) {
   link.addEventListener("click", (event) => {
     if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
     closeSiteMenu();
+    if (locationPath(link.href) !== locationPath(location.href) || !link.hash) return;
     requestAnimationFrame(() => {
       const area = document.getElementById(link.hash.slice(1));
       const heading = area?.querySelector("h1, h2, h3") || area;
@@ -641,14 +748,69 @@ for (const link of siteMenuLinks) {
     });
   });
 }
-document.addEventListener("click", (event) => {
-  if (!siteMenu.contains(event.target)) closeSiteMenu();
+document.addEventListener("click", event => { if (!siteMenu?.contains(event.target)) closeSiteMenu(); });
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && siteMenu?.open) { event.preventDefault(); closeSiteMenu(true); }
 });
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && siteMenu.open) {
-    event.preventDefault();
-    closeSiteMenu(true);
+function highlightNavigation() {
+  const path = locationPath(location.href);
+  const related = pageType === "guide" ? null : location.hash === "#guest-reviews" ? "#guest-reviews" : "#apartments";
+  for (const link of document.querySelectorAll(".nav-middle a")) {
+    const active = locationPath(link.href) === path && (pageType === "guide" ? link.dataset.pageCurrent : link.hash === related);
+    if (active) link.setAttribute("aria-current", pageType === "guide" ? "page" : "location");
+    else link.removeAttribute("aria-current");
   }
-});
-window.addEventListener("hashchange", markFullMenuDestination);
-markFullMenuDestination();
+  for (const link of menuLinks) {
+    if (locationPath(link.href) === path && link.hash === (location.hash || "#top")) link.setAttribute("aria-current","location");
+    else link.removeAttribute("aria-current");
+  }
+}
+window.addEventListener("hashchange", highlightNavigation);
+highlightNavigation();
+
+const lightbox = document.querySelector("#photo-lightbox");
+if (lightbox) {
+  const fullImage = document.querySelector("#lightbox-image");
+  const caption = document.querySelector("#lightbox-caption");
+  const counter = document.querySelector("#lightbox-counter");
+  const albums = [...document.querySelectorAll(".apartment-gallery")].map(album => [...album.querySelectorAll("figure")]);
+  let activeAlbum = [], activeIndex = 0, priorFocus = null;
+  function show(index) {
+    if (!activeAlbum.length) return;
+    activeIndex = (index + activeAlbum.length) % activeAlbum.length;
+    const figure = activeAlbum[activeIndex], image = figure.querySelector("img");
+    fullImage.src = image.currentSrc || image.src;
+    caption.textContent = figure.querySelector("figcaption")?.textContent || image.alt;
+    fullImage.alt = caption.textContent;
+    counter.textContent = (activeIndex + 1) + " / " + activeAlbum.length;
+  }
+  function open(album,index) {
+    priorFocus = album[index]; activeAlbum = album; show(index);
+    lightbox.showModal();
+    lightbox.querySelector(".lightbox-close").focus();
+  }
+  albums.forEach(album => album.forEach((figure,index) => {
+    figure.tabIndex = 0; figure.setAttribute("role","button");
+    figure.addEventListener("click",() => open(album,index));
+    figure.addEventListener("keydown",event => {
+      if (event.key === "Enter" || event.key === " ") { event.preventDefault();open(album,index); }
+    });
+  }));
+  photoSync = () => {
+    albums.forEach(album => album.forEach((figure,index) => {
+      const label = figure.querySelector("figcaption")?.textContent;
+      figure.setAttribute("aria-label",(current === "pt" ? "Ampliar foto " : "Enlarge photo ") + (index + 1) + ": " + label);
+    }));
+    if (lightbox.open) show(activeIndex);
+  };
+  lightbox.querySelector(".lightbox-close").addEventListener("click",() => lightbox.close());
+  lightbox.querySelector(".lightbox-prev").addEventListener("click",() => show(activeIndex - 1));
+  lightbox.querySelector(".lightbox-next").addEventListener("click",() => show(activeIndex + 1));
+  lightbox.addEventListener("click",event => { if (event.target === lightbox) lightbox.close(); });
+  lightbox.addEventListener("close",() => priorFocus?.focus());
+  lightbox.addEventListener("keydown",event => {
+    if (event.key === "ArrowRight") { event.preventDefault(); show(activeIndex+1); }
+    if (event.key === "ArrowLeft") { event.preventDefault(); show(activeIndex-1); }
+  });
+}
+applyLanguage(lang);

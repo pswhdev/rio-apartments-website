@@ -174,3 +174,106 @@
 .site-menu-group a:hover,.site-menu-group a[aria-current="location"]{background:var(--mint);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:850px){.site-menu-panel{width:min(580px,calc(100vw - 40px));gap:11px}}
 @media(max-width:600px){.site-menu-panel{grid-template-columns:repeat(2,minmax(0,1fr));width:calc(100vw - 38px);max-height:calc(85svh - 65px);padding:13px}}
+
+/* Editorial Rio Stays redesign. The homepage is for choosing a stay; the guide lives separately. */
+.redesign{--paper:#fbf9f2;--cream:#f4efe4;--red-accent:#a44431;--ink:#163c39;--line:#d5e0d4;background:var(--paper);color:var(--ink)}
+.redesign .wrap{width:min(1160px,calc(100% - 64px))}
+.redesign .site-top{background:#fffcf6;border-bottom-color:#e4e6d9}
+.redesign .nav .brand,.redesign .footer-brand{display:inline-flex;align-items:baseline;gap:0;letter-spacing:-.08em}
+.redesign .brand .brand-mark{color:inherit;margin-right:5px;font-weight:650;font-size:.81em}
+.redesign .nav-middle a[aria-current="page"]{color:var(--forest);text-decoration:underline;text-decoration-thickness:2px}
+.redesign .nav-right #language{min-height:44px;padding:0 6px}
+.redesign .nav-middle a{border-radius:4px}
+.redesign :is(#top,#about,#apartments,#guest-reviews,#booking){scroll-margin-top:12px}
+.red-eyebrow{margin:0 0 15px;color:var(--forest);font-size:11px;font-weight:800;letter-spacing:.18em;line-height:1.55;text-transform:uppercase}
+.red-eyebrow::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 1px 0;border-radius:50%;background:#c76650}
+.red-hero{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:clamp(28px,5vw,81px);padding:clamp(36px,6vw,88px) 0}
+.red-hero-copy{padding:10px 0 15px}
+.red-hero h1,.red-heading,.red-page-heading{font-family:Outfit,system-ui,sans-serif;font-weight:700;color:var(--ink);letter-spacing:-.06em;line-height:1.02;margin:0}
+.red-hero h1{font-size:clamp(48px,6.35vw,94px);max-width:620px}
+.red-hero h1 em{font-family:Georgia,serif;color:#2d6c61;font-weight:400;letter-spacing:-.075em}
+.red-hero-lead,.red-section-lead{font-size:clamp(15px,1.6vw,18px);line-height:1.65;color:#42615b}
+.red-hero-lead{max-width:430px;margin:23px 0 26px}
+.red-hero-meta{margin:14px 0 0;font-size:12px;color:#496862}
+.red-hero-photo{margin:0;position:relative;min-width:0;overflow:hidden;border-radius:16px;background:#dce7dc}
+.red-hero-photo img{width:100%;height:auto;aspect-ratio:1.05;object-fit:cover;object-position:55% 52%}
+.red-hero-photo figcaption{position:absolute;inset:auto 0 0;color:#fff;padding:19px 16px 13px;background:linear-gradient(transparent,rgba(6,36,32,.76));font-size:12px;line-height:1.35}
+.red-button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 16px;border:1px solid transparent;border-radius:7px;font-size:14px;font-weight:800;text-align:center;line-height:1.35}
+.red-primary{background:var(--forest);color:white}
+.red-primary:hover{background:#205d53}
+.red-outline{color:var(--forest);border-color:#8aaea0;background:#fffcf8}
+.red-outline:hover{background:#e8f1e7}
+.red-homes{background:#edf3e9;padding:clamp(42px,6vw,76px) 0 clamp(52px,7vw,87px)}
+.red-heading{font-size:clamp(34px,4.55vw,59px)}
+.red-section-lead{max-width:665px;margin:12px 0 24px}
+.property-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:27px}
+.property-card{overflow:hidden;background:#fffcf6;border:1px solid #d6e0d3;border-radius:14px;min-width:0}
+.property-photo{display:block;position:relative;overflow:hidden;aspect-ratio:1.65;background:#deebe1}
+.property-photo:focus-visible{outline-offset:-4px;z-index:1}
+.property-photo img{width:100%;height:100%;object-fit:cover;transition:transform .28s}
+.property-photo:hover img{transform:scale(1.035)}
+.property-copy{padding:clamp(18px,3vw,34px);display:flex;flex-direction:column;align-items:flex-start;height:auto}
+.property-copy .red-eyebrow{margin-bottom:8px;letter-spacing:.12em}
+.property-copy h3{margin:0;font:700 clamp(25px,3.2vw,41px)/1.07 Outfit,system-ui,sans-serif;letter-spacing:-.045em}
+.property-description{color:#42615b;line-height:1.6;margin:11px 0 14px;max-width:410px;min-height:3.2em}
+.property-facts{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-wrap:wrap;gap:7px}
+.property-facts li{padding:5px 8px;border-radius:20px;background:#edf3e9;color:#244b42;font-size:12px;font-weight:700}
+.property-actions{display:flex;flex-wrap:wrap;gap:8px}
+.rating-section{padding:clamp(44px,6vw,80px) 0;background:#fffcf7}
+.rating-wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:35px;align-items:start}
+.rating-list{border-top:1px solid var(--line)}
+.rating-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
+.rating-item h3{margin:0 0 5px;font-size:20px;line-height:1.12}
+.rating-item span{font-size:14px;color:#42615b}
+.rating-list>small{display:block;margin-top:10px;color:#496862}
+.red-guide-teaser{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);align-items:stretch;overflow:hidden;border-radius:16px;background:var(--cream);margin:clamp(33px,6vw,75px) auto}
+.red-guide-teaser img{width:100%;height:100%;min-height:220px;object-fit:cover;object-position:center}
+.red-guide-teaser>div{padding:clamp(22px,4.8vw,60px)}
+.red-guide-teaser .red-heading{font-size:clamp(30px,4.2vw,50px)}
+.red-footer{padding:36px 0;background:#0d3e3b;color:#eff8ef}
+.red-footer-inner{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.red-footer .footer-brand span{color:#a7dfca}
+.red-footer p,.red-footer small{font-size:13px;color:#deeee4}
+.footer-links{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:6px 17px}
+.footer-links a{padding:7px 0;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.red-footer-meta{grid-column:1 / -1;border-top:1px solid #567d71;padding-top:13px;display:flex;justify-content:space-between;gap:13px}
+.page-intro{padding:clamp(36px,6vw,76px) 0 clamp(18px,3vw,32px)}
+.page-back{display:inline-block;padding:8px 0 13px;color:var(--forest);font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.red-page-heading{font-size:clamp(43px,8vw,87px)}
+.page-intro .red-section-lead{margin-bottom:13px}
+.page-guide .local-jump-nav{border-top:1px solid var(--line);padding:15px 0 10px}
+.page-guide .local-stops{padding-top:37px}
+.photo-page-jumps{display:flex;flex-wrap:wrap;gap:9px;margin-top:13px}
+.page-photos .gallery-section{padding-top:clamp(35px,5.25vw,70px)}
+.page-photos .gallery-section h2{margin-top:0}
+@media(max-width:850px){
+  .red-hero{gap:26px}
+  .redesign .wrap{width:calc(100% - 42px)}
+}
+@media(max-width:700px){
+  .red-hero,.property-grid,.rating-wrap{grid-template-columns:1fr}
+  .red-hero{gap:16px;padding-top:30px}
+  .red-hero-copy{padding-bottom:0}
+  .red-hero h1{font-size:clamp(43px,10.5vw,69px)}
+  .red-hero-lead{margin:14px 0 19px}
+  .red-hero-photo img{aspect-ratio:1.62}
+  .red-hero-photo figcaption{font-size:11px}
+  .property-description{min-height:auto}
+  .rating-wrap{gap:11px}
+  .red-guide-teaser{grid-template-columns:1fr}
+  .red-guide-teaser img{max-height:210px;min-height:0;aspect-ratio:2}
+  .red-footer-inner{grid-template-columns:1fr;gap:11px}
+  .footer-links{justify-content:flex-start}
+  .rating-item a{flex-shrink:0;font-size:13px}
+}
+@media(max-width:400px){
+  .redesign .wrap{width:calc(100% - 30px)}
+  .rating-item{align-items:flex-start;flex-direction:column;gap:6px}
+  .red-footer-meta{flex-wrap:wrap}
+}
+
+/* Listing names are preserved as written on Airbnb; allow normal wrapping. */
+.property-copy h3{font-size:clamp(23px,3vw,35px)}
+.photo-page-jumps .red-button{max-width:100%;text-align:left;overflow-wrap:anywhere}
+.page-photos .gallery-section h2{max-width:880px}
+.rating-item h3{font-size:18px}
