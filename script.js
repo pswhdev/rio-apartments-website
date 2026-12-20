@@ -428,6 +428,37 @@ const extraPlaceStrings={
   }
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], extraPlaceStrings[locale]);
+const guestReviewStrings={
+  "en": {
+    "reviewJump": "Guest reviews ↗",
+    "reviewKicker": "GUEST FEEDBACK · AIRBNB",
+    "reviewTitle": "What guests say",
+    "reviewLead": "A few highlights from public Airbnb reviews, summarized in our own words. Open either listing to read the full reviews.",
+    "reviewSourceDate": "Airbnb ratings checked on 20 December 2026.",
+    "reviewRead": "Read reviews on Airbnb ↗",
+    "reviewBeachScore": "5.0 / 5 · 102 reviews",
+    "reviewPepeScore": "5.0 / 5 · 4 reviews",
+    "reviewBeachA": "One guest enjoyed breakfast on the spacious terrace overlooking the beach, just across the street.",
+    "reviewBeachB": "Another praised the cleanliness, how well equipped the apartment was, and the host’s quick, attentive replies.",
+    "reviewPepeA": "A returning guest highlighted the beach across the road, the roomy balcony, and easy access to the metro, shops and restaurants.",
+    "reviewPepeB": "Another singled out the sweeping sea and mountain views and said they spent hours enjoying them from the balcony."
+  },
+  "pt": {
+    "reviewJump": "Avaliações dos hóspedes ↗",
+    "reviewKicker": "AVALIAÇÕES · AIRBNB",
+    "reviewTitle": "O que os hóspedes dizem",
+    "reviewLead": "Reunimos alguns destaques de avaliações públicas do Airbnb, resumidos com nossas palavras. Abra o anúncio para ler os comentários completos.",
+    "reviewSourceDate": "Notas no Airbnb consultadas em 20 de dezembro de 2026.",
+    "reviewRead": "Ler avaliações no Airbnb ↗",
+    "reviewBeachScore": "5,0 / 5 · 102 avaliações",
+    "reviewPepeScore": "5,0 / 5 · 4 avaliações",
+    "reviewBeachA": "Um hóspede gostou de tomar café da manhã no terraço amplo, com vista para a praia do outro lado da rua.",
+    "reviewBeachB": "Outro elogiou a limpeza, o apartamento bem equipado e as respostas rápidas e atenciosas da anfitriã.",
+    "reviewPepeA": "Um hóspede que voltou destacou a praia em frente, a varanda espaçosa e a facilidade de chegar ao metrô, aos mercados e aos restaurantes.",
+    "reviewPepeB": "Outro destacou a vista ampla para o mar e as montanhas e contou que passou horas apreciando a paisagem da varanda."
+  }
+};
+for (const locale of ["en", "pt"]) Object.assign(strings[locale], guestReviewStrings[locale]);
 const languageButton=document.querySelector("#language");let current="en";
 function applyLanguage(lang){current=lang==="pt"?"pt":"en";document.documentElement.lang=current==="pt"?"pt-BR":"en";for(const node of document.querySelectorAll("[data-t]")){const value=strings[current][node.dataset.t];if(value)node.textContent=value;}for(const node of document.querySelectorAll("[data-html]")){const value=strings[current][node.dataset.html];if(value)node.innerHTML=value;}document.querySelector(".local-jump-nav").setAttribute("aria-label",strings[current].jumpNavLabel);document.querySelector("#language-label").textContent=current==="pt"?"EN":"PT";languageButton.setAttribute("aria-label",current==="pt"?"Switch to English":"Mudar para português");document.title=current==="pt"?"Rio Stays — Apartamentos por temporada no Rio de Janeiro":"Rio Stays — Your place in Rio de Janeiro";try{localStorage.setItem("rioLanguage",current)}catch{}}
 languageButton.addEventListener("click",()=>applyLanguage(current==="en"?"pt":"en"));document.querySelector("#year").textContent=new Date().getFullYear();let lang="en";try{lang=localStorage.getItem("rioLanguage")||(navigator.language.toLowerCase().startsWith("pt")?"pt":"en")}catch{lang=navigator.language.toLowerCase().startsWith("pt")?"pt":"en"}applyLanguage(lang);
@@ -508,7 +539,8 @@ function markNavDestination() {
     "#day-planner": "#rio",
     "#sights": "#rio",
     "#beach-gallery": "#apartments",
-    "#pepe-gallery": "#apartments"
+    "#pepe-gallery": "#apartments",
+    "#guest-reviews": "#apartments"
   };
   const hash = window.location.hash;
   const destination = subsectionParents[hash] || hash;

@@ -133,3 +133,14 @@
 .dining-group + .dining-group { margin-top: 29px; }
 .dining-group .sights-city { margin: 0 0 13px; }
 .coastal-outing h4 { margin: 0 0 6px; font-size: 19px; }
+
+/* Guest feedback from public Airbnb listings; no personal identifiers. */
+#guest-reviews{scroll-margin-top:12px}
+.reviews-section{background:#eaf3ed}
+.reviews-jump{margin:0 0 18px}
+.review-card h3{margin:0 0 8px;font-size:clamp(23px,3vw,30px);line-height:1.15}
+.review-card .review-score{margin:0 0 12px;color:var(--forest);font-weight:800}
+.review-points{margin:0 0 18px;padding-left:1.2em;line-height:1.65;color:var(--muted)}
+.review-points li+li{margin-top:7px}
+.review-card .inline-link{margin-top:auto}
+.review-source-date{margin:16px 0 0;color:var(--muted);font-size:13px}
