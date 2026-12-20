@@ -689,8 +689,7 @@ const pepeForecastStrings = {
   en: {
     dayLead: "Check the forecast for Praia do Pepê before heading out. If you’re going in the water, check the coastal notices too.",
     pepeWeatherTitle: "Praia do Pepê forecast",
-    pepeWidgetHelp: "Temperature, rainfall and wind in Rio local time. Scroll the forecast sideways to see later hours.",
-    pepeWidgetTitle: "Windguru forecast for Praia do Pepê",
+    pepeWeatherBody: "See the beach forecast for the next few days: high and low temperatures, chance of rain, wind and UV index.",
     pepeWeatherLink: "Check the Pepê forecast on Climatempo ↗",
     cityForecastSummary: "Planning a trip across Rio? See the city forecast",
     livePostinho: "Check waves, wind and water temperature at Pepê ↗"
@@ -698,8 +697,7 @@ const pepeForecastStrings = {
   pt: {
     dayLead: "Confira a previsão para a Praia do Pepê antes de sair. Se for entrar no mar, consulte também os avisos para o litoral.",
     pepeWeatherTitle: "Previsão na Praia do Pepê",
-    pepeWidgetHelp: "Temperatura, chuva e vento no horário do Rio. Deslize a tabela para o lado para ver os próximos horários.",
-    pepeWidgetTitle: "Previsão da Windguru para a Praia do Pepê",
+    pepeWeatherBody: "Veja a previsão para os próximos dias na praia: mínimas e máximas, chance de chuva, vento e índice UV.",
     pepeWeatherLink: "Ver previsão do Pepê no Climatempo ↗",
     cityForecastSummary: "Vai passear pelo Rio? Veja a previsão da cidade",
     livePostinho: "Ver ondas, vento e temperatura da água no Pepê ↗"
@@ -718,15 +716,6 @@ const titles = {
 };
 
 function updateWeather() {
-  const localForecast = document.querySelector("#pepe-forecast");
-  if (localForecast) {
-    const source = new URL(localForecast.src);
-    if (source.searchParams.get("lng") !== current) {
-      source.searchParams.set("lng", current);
-      localForecast.src = source.href;
-    }
-    localForecast.title = strings[current].pepeWidgetTitle;
-  }
   const frame = document.querySelector("#rio-weather");
   if (!frame) return;
   const frameUrl = "./weather.html?lang=" + current;

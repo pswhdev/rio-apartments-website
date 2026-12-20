@@ -288,6 +288,3 @@
 .city-forecast{margin-top:20px;padding-top:12px;border-top:1px solid var(--line)}
 .city-forecast summary{min-height:44px;padding:10px 0;color:var(--forest);font-size:14px;font-weight:700;cursor:pointer}
 .city-forecast summary:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
-
-.weather-card .red-button{margin-top:5px}
-.weather-card #pepe-forecast{height:172px;margin:12px 0 10px;border:1px solid var(--line);border-radius:8px;background:#fff}
