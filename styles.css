@@ -324,10 +324,17 @@
 .guide-photo figcaption a{text-decoration:underline;text-underline-offset:2px}
 .guide-photo-pepe-sunset img{object-position:center 55%}
 .guide-photo-ilha-da-gigoia img{object-position:center 52%}
-.sights-city-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:14px;align-items:center;margin:24px 0 16px;padding:13px;border:1px solid #d5e0d4;border-radius:13px;background:#eff6ee}
-.sights-city-feature .sights-city{margin:0;padding:0 10px;border:0;font:700 clamp(22px,4vw,36px)/1.07 Outfit,system-ui,sans-serif;letter-spacing:-.04em}
-.sights-city-feature .guide-photo{margin:0}
-.sights-city-feature .guide-photo img{height:clamp(100px,14vw,176px);aspect-ratio:auto}
 .guide-photo-cristo-redentor img{object-position:center 53%}
 .guide-photo-mac-niteroi img{object-position:center 48%}
-@media(max-width:480px){.sights-city-feature{grid-template-columns:1fr;gap:8px}.sights-city-feature .sights-city{padding:1px 0}.sights-city-feature .guide-photo img{height:130px}}
+
+/* Match the image and credit treatment across every attraction. */
+.sight-card .guide-photo{margin:0 0 11px}
+.sight-card .guide-photo img{aspect-ratio:16/10}
+.sight-card .guide-photo figcaption{text-align:left}
+.sight-card .guide-photo-pao-de-acucar img{object-position:center 37%}
+.coastal-photo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:12px 0 13px}
+.coastal-photo-pair .guide-photo{margin:0}
+.coastal-photo-pair .guide-photo figcaption{text-align:left}
+.coastal-photo-pair .guide-photo figcaption a{font-weight:500}
+.coastal-beach-label{display:block;color:var(--ink);font-size:13px;font-weight:800}
+@media(max-width:480px){.coastal-photo-pair .guide-photo img{aspect-ratio:4/3}}

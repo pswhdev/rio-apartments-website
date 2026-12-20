@@ -729,6 +729,29 @@ const guidePhotoStrings = {
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], guidePhotoStrings[locale]);
 
+const sightPhotoStrings = {
+  "en": {
+    "guideSightPhoto1": "Sugarloaf Mountain seen from Morro da Urca",
+    "guideSightPhoto2": "Imperial palms at the Rio Botanical Garden",
+    "guideSightPhoto3": "Exterior of the Museum of Tomorrow in Rio",
+    "guideSightPhoto4": "View over Niterói from Parque da Cidade",
+    "guideSightPhoto5": "Santa Cruz Fortress on the shore of Guanabara Bay",
+    "guideSightPhoto6": "Itacoatiara beach in Niterói",
+    "guideSightPhoto7": "Prainha beach in Rio de Janeiro",
+    "guideSightPhoto8": "Grumari beach and the surrounding landscape"
+  },
+  "pt": {
+    "guideSightPhoto1": "Pão de Açúcar visto do Morro da Urca",
+    "guideSightPhoto2": "Palmeiras imperiais no Jardim Botânico do Rio",
+    "guideSightPhoto3": "Exterior do Museu do Amanhã, no Rio",
+    "guideSightPhoto4": "Vista de Niterói a partir do Parque da Cidade",
+    "guideSightPhoto5": "Fortaleza de Santa Cruz da Barra à beira da Baía de Guanabara",
+    "guideSightPhoto6": "Praia de Itacoatiara, em Niterói",
+    "guideSightPhoto7": "Prainha, no Rio de Janeiro",
+    "guideSightPhoto8": "Praia de Grumari e sua paisagem"
+  }
+};
+for (const locale of ["en", "pt"]) Object.assign(strings[locale], sightPhotoStrings[locale]);
 const languageButton = document.querySelector("#language");
 const pageType = document.body.dataset.page;
 const siteMenu = document.querySelector("#site-menu");
