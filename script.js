@@ -203,7 +203,7 @@ const outdoorStrings={
     "canoaOutdoorTip": "Try paddling as a group. Dia Lindo lists single-session outrigger canoe lessons in Barra; ask where the group meets before heading out.",
     "canoaOutdoorTag": "BARRA DA TIJUCA",
     "canoaOutdoorLink0": "Dia Lindo · outrigger canoeing ↗",
-    "sandOutdoorTitle": "Beach tennis & footvolley",
+    "sandOutdoorTitle": "Footvolley & beach tennis",
     "sandOutdoorTip": "Match Beach Club offers beach tennis near Rua Tenente Ayrton Pereira. For footvolley, Atytude lists a class location opposite Olegário Maciel.",
     "sandOutdoorTag": "PRAIA DO PEPÊ · ON THE SAND",
     "sandOutdoorLink0": "Match Beach Club ↗",
@@ -299,7 +299,7 @@ const outdoorStrings={
     "canoaOutdoorTip": "Experimente remar em grupo. A Dia Lindo oferece aulas avulsas de canoa havaiana na Barra; confirme de onde sai a turma antes de ir.",
     "canoaOutdoorTag": "BARRA DA TIJUCA",
     "canoaOutdoorLink0": "Dia Lindo · canoa havaiana ↗",
-    "sandOutdoorTitle": "Beach tennis e futevôlei",
+    "sandOutdoorTitle": "Futevôlei e beach tennis",
     "sandOutdoorTip": "O Match Beach Club oferece beach tennis na altura da Rua Tenente Ayrton Pereira. Para futevôlei, a Atytude tem uma unidade em frente à Olegário Maciel.",
     "sandOutdoorTag": "PRAIA DO PEPÊ · NA AREIA",
     "sandOutdoorLink0": "Match Beach Club ↗",
@@ -809,6 +809,21 @@ const moreApartmentPhotoStrings = {
   }
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], moreApartmentPhotoStrings[locale]);
+const sportStripStrings = {
+  "en": {
+    "sportStripAlt0": "Kitesurfers with colourful kites on blue water",
+    "sportStripCredit0": "Kitesurfing in Cabo Frio, Rio de Janeiro state",
+    "sportStripAlt1": "A footvolley player kicking the ball above the net",
+    "sportStripCredit1": "Footvolley practice on a beach court in Rio de Janeiro"
+  },
+  "pt": {
+    "sportStripAlt0": "Praticantes de kitesurfe com pipas coloridas sobre a água",
+    "sportStripCredit0": "Kitesurfe em Cabo Frio, no estado do Rio de Janeiro",
+    "sportStripAlt1": "Jogador de futevôlei chutando a bola acima da rede",
+    "sportStripCredit1": "Treino de futevôlei na areia no Rio de Janeiro"
+  }
+};
+for (const locale of ["en", "pt"]) Object.assign(strings[locale], sportStripStrings[locale]);
 const languageButton = document.querySelector("#language");
 const pageType = document.body.dataset.page;
 const siteMenu = document.querySelector("#site-menu");
