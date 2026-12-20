@@ -765,7 +765,7 @@ const guideExtrasStrings = {
     "guideExtrasAlt1": "Açaí topped with strawberries, bananas and granola",
     "guideExtrasCaption2": "Pizza margherita",
     "guideExtrasAlt2": "A Brazilian margherita pizza with a stuffed crust",
-    "guideExtrasCaption3": "Surf at Postinho · Rio Pro 2016",
+    "guideSurfPhotoAlt": "Surfer riding a wave at Postinho",
     "guideExtrasAlt3": "Miguel Pupo surfing at Postinho during the 2016 Rio Pro"
   },
   "pt": {
@@ -776,7 +776,7 @@ const guideExtrasStrings = {
     "guideExtrasAlt1": "Açaí com morangos, bananas e granola",
     "guideExtrasCaption2": "Pizza marguerita",
     "guideExtrasAlt2": "Pizza marguerita brasileira com borda recheada",
-    "guideExtrasCaption3": "Surfe no Postinho · Rio Pro 2016",
+    "guideSurfPhotoAlt": "Surfista manobrando numa onda no Postinho",
     "guideExtrasAlt3": "Miguel Pupo surfando no Postinho durante o Rio Pro de 2016"
   }
 };
