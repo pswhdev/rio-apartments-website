@@ -83,6 +83,7 @@ for (const locale of ["en", "pt"]) Object.assign(strings[locale], neighbourhoodS
 })[locale]);
 const transportStrings={
   "en": {
+    "navTransport": "Transport",
     "transIntro": "Getting around Rio ↗",
     "transKicker": "FROM JARDIM OCEÂNICO",
     "transTitle": "Getting around Rio",
@@ -104,6 +105,7 @@ const transportStrings={
     "transAirportTaxi": "Galeão: taxis and pick-up locations ↗"
   },
   "pt": {
+    "navTransport": "Transporte",
     "transIntro": "Como se locomover no Rio ↗",
     "transKicker": "SAINDO DO JARDIM OCEÂNICO",
     "transTitle": "Como se locomover no Rio",
@@ -194,3 +196,21 @@ lightbox.addEventListener("keydown",event=>{
   if(event.key==="ArrowRight"){event.preventDefault();showPhoto(activePhoto+1);}
   if(event.key==="ArrowLeft"){event.preventDefault();showPhoto(activePhoto-1);}
 });
+
+/* Keep the current destination visible in the site navigation. */
+const sectionNavLinks = document.querySelectorAll(".nav-middle a");
+function markNavDestination() {
+  const subsectionParents = {
+    "#local-guide-stops": "#rio",
+    "#beach-gallery": "#apartments",
+    "#pepe-gallery": "#apartments"
+  };
+  const hash = window.location.hash;
+  const destination = subsectionParents[hash] || hash;
+  for (const link of sectionNavLinks) {
+    if (link.getAttribute("href") === destination) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
+  }
+}
+window.addEventListener("hashchange", markNavDestination);
+markNavDestination();
