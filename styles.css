@@ -363,3 +363,11 @@
 .guide-photo-credits li strong,.guide-photo-credits li span{display:block}
 .guide-photo-credits a{text-decoration:underline;text-underline-offset:2px}
 @media(max-width:600px){.guide-photo-credits ul{grid-template-columns:1fr}}
+
+/* Decorative category icons, not business logos. */
+.guide-icon-library{position:absolute;overflow:hidden;pointer-events:none}
+.guide-card-title{display:flex;align-items:center;gap:10px;margin:0 0 9px;min-width:0}
+.outdoor-card .guide-card-title :is(h3,h4){margin:0;min-width:0}
+.guide-card-icon{display:inline-grid;place-items:center;flex:0 0 35px;width:35px;height:35px;border-radius:9px;color:#0d5147;background:#e6f4eb}
+.food-card .guide-card-icon{background:#f8ecd9;color:#7a491e}
+.guide-photo-futevolei-horizontal img{object-position:center 47%}

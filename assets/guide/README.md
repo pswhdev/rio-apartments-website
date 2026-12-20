@@ -19,4 +19,4 @@ The images below were resized and converted to WebP. The displayed crop is set i
 - `pizza-margherita.webp` — [original](<https://commons.wikimedia.org/wiki/File:Pizza_Margherita_com_borda_de_p%C3%A3ozinho_recheada.png>), Avelludo, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - `postinho-surf.webp` — [original](<https://commons.wikimedia.org/wiki/File:Miguel_Pupo_(2016).jpg>), Bernardo G., [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
 - `kitesurfe-pepe.webp` — owner-supplied photo of Praia do Pepê, cropped and enhanced for RioStays with the owner’s permission. No public reuse license is granted.
-- `futevolei-dia.webp` — [original](https://commons.wikimedia.org/wiki/File:Footvolley_footwork.jpg), Felipe.bzra, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- `futevolei-horizontal.webp` — [original](https://commons.wikimedia.org/wiki/File:Foot-Volley.jpg), Charliew92, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

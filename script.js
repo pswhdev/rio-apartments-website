@@ -813,14 +813,14 @@ const sportStripStrings = {
   "en": {
     "sportStripAlt0": "Colourful kites over the sea at Praia do Pepê",
     "sportStripCredit0": "Kitesurfing at Praia do Pepê",
-    "sportStripAlt1": "Footvolley player controlling the ball on a beach court in daylight",
-    "sportStripCredit1": "Footvolley practice on a beach court in Rio de Janeiro"
+    "sportStripAlt1": "Footvolley player making an overhead kick above the net",
+    "sportStripCredit1": "Footvolley: overhead kick"
   },
   "pt": {
     "sportStripAlt0": "Pipas coloridas de kitesurfe sobre o mar da Praia do Pepê",
     "sportStripCredit0": "Kitesurfe na Praia do Pepê",
-    "sportStripAlt1": "Jogador de futevôlei dominando a bola numa quadra de areia durante o dia",
-    "sportStripCredit1": "Treino de futevôlei na areia no Rio de Janeiro"
+    "sportStripAlt1": "Jogador de futevôlei chutando a bola de bicicleta acima da rede",
+    "sportStripCredit1": "Futevôlei: chute de bicicleta"
   }
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], sportStripStrings[locale]);
