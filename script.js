@@ -683,6 +683,8 @@ const redesignStrings = {
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], redesignStrings[locale]);
 
+const favouriteKiosk = {"en":{"beachK08Label":"OUR FAVOURITE · AV. DO PEPÊ","beachK08Text":"Our favourite spot for a break on the beach, opposite Av. do Pepê, 890. It’s also a meeting point for local kitesurfers.","beachK08Link":"K08 · beach kiosk ↗"},"pt":{"beachK08Label":"NOSSO FAVORITO · AV. DO PEPÊ","beachK08Text":"Nosso quiosque favorito para fazer uma pausa na praia, em frente ao nº 890 da Av. do Pepê. Também é ponto de encontro de quem pratica kitesurfe.","beachK08Link":"K08 · quiosque na praia ↗"}};
+for (const locale of ["en", "pt"]) Object.assign(strings[locale], favouriteKiosk[locale]);
 const languageButton = document.querySelector("#language");
 const pageType = document.body.dataset.page;
 const siteMenu = document.querySelector("#site-menu");
