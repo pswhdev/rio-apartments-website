@@ -685,8 +685,25 @@ for (const locale of ["en", "pt"]) Object.assign(strings[locale], redesignString
 
 const favouriteKiosk = {"en":{"beachK08Label":"OUR FAVOURITE · AV. DO PEPÊ","beachK08Text":"Our favourite spot for a break on the beach, opposite Av. do Pepê, 890. It’s also a meeting point for local kitesurfers.","beachK08Link":"K08 · beach kiosk ↗"},"pt":{"beachK08Label":"NOSSO FAVORITO · AV. DO PEPÊ","beachK08Text":"Nosso quiosque favorito para fazer uma pausa na praia, em frente ao nº 890 da Av. do Pepê. Também é ponto de encontro de quem pratica kitesurfe.","beachK08Link":"K08 · quiosque na praia ↗"}};
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], favouriteKiosk[locale]);
-const webcamStrings = {"en":{"livePostinho":"Check waves and wind in Barra ↗"},"pt":{"livePostinho":"Ver ondas e vento na Barra ↗"}};
-for (const locale of ["en", "pt"]) Object.assign(strings[locale], webcamStrings[locale]);
+const pepeForecastStrings = {
+  en: {
+    dayLead: "Check the forecast for Praia do Pepê before heading out. If you’re going in the water, check the coastal notices too.",
+    pepeWeatherTitle: "Praia do Pepê forecast",
+    pepeWeatherBody: "See the beach forecast for the next few days: high and low temperatures, chance of rain, wind and UV index.",
+    pepeWeatherLink: "Check the Pepê forecast on Climatempo ↗",
+    cityForecastSummary: "Planning a trip across Rio? See the city forecast",
+    livePostinho: "Check waves, wind and water temperature at Pepê ↗"
+  },
+  pt: {
+    dayLead: "Confira a previsão para a Praia do Pepê antes de sair. Se for entrar no mar, consulte também os avisos para o litoral.",
+    pepeWeatherTitle: "Previsão na Praia do Pepê",
+    pepeWeatherBody: "Veja a previsão para os próximos dias na praia: mínimas e máximas, chance de chuva, vento e índice UV.",
+    pepeWeatherLink: "Ver previsão do Pepê no Climatempo ↗",
+    cityForecastSummary: "Vai passear pelo Rio? Veja a previsão da cidade",
+    livePostinho: "Ver ondas, vento e temperatura da água no Pepê ↗"
+  }
+};
+for (const locale of ["en", "pt"]) Object.assign(strings[locale], pepeForecastStrings[locale]);
 const languageButton = document.querySelector("#language");
 const pageType = document.body.dataset.page;
 const siteMenu = document.querySelector("#site-menu");

@@ -282,3 +282,9 @@
 .section-end{display:flex;justify-content:flex-end;margin-top:clamp(20px,3vw,34px)}
 .section-return{font-size:13px;font-weight:700}
 .section-return:focus-visible{outline-color:var(--forest)}
+
+/* Fragment targets keep keyboard position without outlining an entire section. */
+.redesign #guide-links:focus,.redesign #top[tabindex="-1"]:focus{outline:none}
+.city-forecast{margin-top:20px;padding-top:12px;border-top:1px solid var(--line)}
+.city-forecast summary{min-height:44px;padding:10px 0;color:var(--forest);font-size:14px;font-weight:700;cursor:pointer}
+.city-forecast summary:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
