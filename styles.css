@@ -277,3 +277,8 @@
 .photo-page-jumps .red-button{max-width:100%;text-align:left;overflow-wrap:anywhere}
 .page-photos .gallery-section h2{max-width:880px}
 .rating-item h3{font-size:18px}
+
+/* Secondary return controls sit at the end of each content section. */
+.section-end{display:flex;justify-content:flex-end;margin-top:clamp(20px,3vw,34px)}
+.section-return{font-size:13px;font-weight:700}
+.section-return:focus-visible{outline-color:var(--forest)}
