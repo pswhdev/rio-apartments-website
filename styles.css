@@ -144,3 +144,33 @@
 .review-points li+li{margin-top:7px}
 .review-card .inline-link{margin-top:auto}
 .review-source-date{margin:16px 0 0;color:var(--muted);font-size:13px}
+
+/* Full section menu, in addition to the three persistent mobile shortcuts. */
+#booking{scroll-margin-top:12px}
+.nav-right { gap: clamp(8px, 1.65vw, 22px); }
+.site-menu{position:relative}
+.site-menu summary{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;padding:0 12px;border:1px solid #c8ded3;border-radius:6px;
+  background:#f4faf6;color:var(--forest);font-size:14px;font-weight:800;
+  list-style:none;cursor:pointer;white-space:nowrap;user-select:none
+}
+.site-menu summary::-webkit-details-marker{display:none}
+.site-menu summary::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.site-menu[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.site-menu summary:hover,.site-menu[open] summary{background:var(--mint)}
+.site-menu summary:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.site-menu-panel{
+  position:absolute;z-index:2;right:0;top:calc(100% + 9px);
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;
+  width:min(660px,calc(100vw - 32px));max-height:min(67vh,580px);overflow:auto;
+  padding:18px;border:1px solid #d6e5db;border-radius:12px;
+  background:#fffefa;box-shadow:0 16px 38px #0f393326;color:var(--text)
+}
+.site-menu:not([open]) .site-menu-panel{display:none}
+.site-menu-heading{margin:0 0 7px;padding:0 8px;color:var(--forest);font-weight:850;font-size:13px}
+.site-menu-group ul{list-style:none;margin:0;padding:0}
+.site-menu-group a{display:flex;align-items:center;min-height:44px;padding:6px 8px;border-radius:6px;font-size:14px;line-height:1.28}
+.site-menu-group a:hover,.site-menu-group a[aria-current="location"]{background:var(--mint);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:850px){.site-menu-panel{width:min(580px,calc(100vw - 40px));gap:11px}}
+@media(max-width:600px){.site-menu-panel{grid-template-columns:repeat(2,minmax(0,1fr));width:calc(100vw - 38px);max-height:calc(85svh - 65px);padding:13px}}

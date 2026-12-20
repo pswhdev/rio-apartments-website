@@ -459,8 +459,57 @@ const guestReviewStrings={
   }
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], guestReviewStrings[locale]);
+const fullMenuStrings={
+  "en": {
+    "fullMenu": "Menu",
+    "fullMenuLabel": "All site sections",
+    "topNavLabel": "Main navigation",
+    "menuStays": "Staying with us",
+    "menuHome": "Home",
+    "menuAbout": "About Rio Stays",
+    "menuApartments": "Apartments",
+    "menuBeachGallery": "Photos: Beach and Mountains Rio",
+    "menuPepeGallery": "Photos: Pepê Mar e Montanhas",
+    "menuReviews": "Guest reviews",
+    "menuBooking": "How to book",
+    "menuNeighbourhood": "Jardim Oceânico",
+    "menuAround": "Around Pepê",
+    "menuBeach": "Beach & lagoon",
+    "menuSports": "Activities & sports",
+    "menuFood": "Where to eat",
+    "menuShopping": "Shopping",
+    "menuPlan": "Plan your day",
+    "menuForecast": "Weather & tides",
+    "menuSights": "Rio & Niterói attractions",
+    "menuTransport": "Transport"
+  },
+  "pt": {
+    "fullMenu": "Menu",
+    "fullMenuLabel": "Todas as seções do site",
+    "topNavLabel": "Menu principal",
+    "menuStays": "Hospedagem",
+    "menuHome": "Início",
+    "menuAbout": "Sobre o Rio Stays",
+    "menuApartments": "Apartamentos",
+    "menuBeachGallery": "Fotos: Beach and Mountains Rio",
+    "menuPepeGallery": "Fotos: Pepê Mar e Montanhas",
+    "menuReviews": "Avaliações dos hóspedes",
+    "menuBooking": "Como reservar",
+    "menuNeighbourhood": "Jardim Oceânico",
+    "menuAround": "Perto do Pepê",
+    "menuBeach": "Praia e lagoa",
+    "menuSports": "Atividades e esportes",
+    "menuFood": "Onde comer",
+    "menuShopping": "Compras",
+    "menuPlan": "Planeje o dia",
+    "menuForecast": "Tempo e marés",
+    "menuSights": "Atrações no Rio e em Niterói",
+    "menuTransport": "Transporte"
+  }
+};
+for (const locale of ["en", "pt"]) Object.assign(strings[locale], fullMenuStrings[locale]);
 const languageButton=document.querySelector("#language");let current="en";
-function applyLanguage(lang){current=lang==="pt"?"pt":"en";document.documentElement.lang=current==="pt"?"pt-BR":"en";for(const node of document.querySelectorAll("[data-t]")){const value=strings[current][node.dataset.t];if(value)node.textContent=value;}for(const node of document.querySelectorAll("[data-html]")){const value=strings[current][node.dataset.html];if(value)node.innerHTML=value;}document.querySelector(".local-jump-nav").setAttribute("aria-label",strings[current].jumpNavLabel);document.querySelector("#language-label").textContent=current==="pt"?"EN":"PT";languageButton.setAttribute("aria-label",current==="pt"?"Switch to English":"Mudar para português");document.title=current==="pt"?"Rio Stays — Apartamentos por temporada no Rio de Janeiro":"Rio Stays — Your place in Rio de Janeiro";try{localStorage.setItem("rioLanguage",current)}catch{}}
+function applyLanguage(lang){current=lang==="pt"?"pt":"en";document.documentElement.lang=current==="pt"?"pt-BR":"en";for(const node of document.querySelectorAll("[data-t]")){const value=strings[current][node.dataset.t];if(value)node.textContent=value;}for(const node of document.querySelectorAll("[data-html]")){const value=strings[current][node.dataset.html];if(value)node.innerHTML=value;}document.querySelector(".local-jump-nav").setAttribute("aria-label",strings[current].jumpNavLabel);document.querySelector("header nav").setAttribute("aria-label",strings[current].topNavLabel);document.querySelector("#site-menu-panel").setAttribute("aria-label",strings[current].fullMenuLabel);document.querySelector("#language-label").textContent=current==="pt"?"EN":"PT";languageButton.setAttribute("aria-label",current==="pt"?"Switch to English":"Mudar para português");document.title=current==="pt"?"Rio Stays — Apartamentos por temporada no Rio de Janeiro":"Rio Stays — Your place in Rio de Janeiro";try{localStorage.setItem("rioLanguage",current)}catch{}}
 languageButton.addEventListener("click",()=>applyLanguage(current==="en"?"pt":"en"));document.querySelector("#year").textContent=new Date().getFullYear();let lang="en";try{lang=localStorage.getItem("rioLanguage")||(navigator.language.toLowerCase().startsWith("pt")?"pt":"en")}catch{lang=navigator.language.toLowerCase().startsWith("pt")?"pt":"en"}applyLanguage(lang);
 
 /* Keep the preview functional while prepared photo assets are being uploaded. */
@@ -540,7 +589,8 @@ function markNavDestination() {
     "#sights": "#rio",
     "#beach-gallery": "#apartments",
     "#pepe-gallery": "#apartments",
-    "#guest-reviews": "#apartments"
+    "#guest-reviews": "#apartments",
+    "#booking": "#apartments"
   };
   const hash = window.location.hash;
   const destination = subsectionParents[hash] || hash;
@@ -563,3 +613,42 @@ function updateWeatherLanguage() {
 }
 languageButton.addEventListener("click", updateWeatherLanguage);
 updateWeatherLanguage();
+
+const siteMenu = document.querySelector("#site-menu");
+const siteMenuTrigger = document.querySelector("#site-menu-trigger");
+const siteMenuLinks = [...siteMenu.querySelectorAll("a[href^='#']")];
+function markFullMenuDestination() {
+  for (const link of siteMenuLinks) {
+    if (link.hash === location.hash) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
+  }
+}
+function closeSiteMenu(returnFocus = false) {
+  if (!siteMenu.open) return;
+  siteMenu.open = false;
+  if (returnFocus) siteMenuTrigger.focus();
+}
+for (const link of siteMenuLinks) {
+  link.addEventListener("click", (event) => {
+    if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    closeSiteMenu();
+    requestAnimationFrame(() => {
+      const area = document.getElementById(link.hash.slice(1));
+      const heading = area?.querySelector("h1, h2, h3") || area;
+      if (!heading) return;
+      if (!heading.hasAttribute("tabindex")) heading.tabIndex = -1;
+      heading.focus({preventScroll:true});
+    });
+  });
+}
+document.addEventListener("click", (event) => {
+  if (!siteMenu.contains(event.target)) closeSiteMenu();
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && siteMenu.open) {
+    event.preventDefault();
+    closeSiteMenu(true);
+  }
+});
+window.addEventListener("hashchange", markFullMenuDestination);
+markFullMenuDestination();
