@@ -101,7 +101,9 @@ const transportStrings={
     "transJae": "Jaé and transfer rules ↗",
     "transVlt": "VLT routes ↗",
     "transTaxi": "Taxis and airport transfers",
-    "transTaxiTip": "In the city, you can request a licensed taxi through the city’s TAXI.RIO app. If you’re arriving at Galeão, follow the signs to the official taxi rank or use an authorised taxi counter inside the terminal. Guests can ask us for local driver recommendations.",
+    "transTaxiTip": "To request a licensed cab through the city’s TAXI.RIO app, you’ll need a Brazilian CPF to register. If you’re arriving at Galeão, follow the signs to the official taxi rank or use an authorised taxi counter inside the terminal.",
+    "transTrustedTaxiTitle": "Trusted drivers for guests.",
+    "transTrustedTaxiNote": "You’ll find our trusted drivers’ WhatsApp numbers under “Trusted taxis” in your apartment’s house manual. If you need a ride before check-in, message us through your Airbnb reservation.",
     "transAirportTaxi": "Galeão: taxis and pick-up locations ↗"
   },
   "pt": {
@@ -123,7 +125,9 @@ const transportStrings={
     "transJae": "Jaé e regras de integração ↗",
     "transVlt": "Linhas do VLT ↗",
     "transTaxi": "Táxis e aeroportos",
-    "transTaxiTip": "Na cidade, dá para chamar um táxi licenciado pelo aplicativo TAXI.RIO da Prefeitura. Se chegar pelo Galeão, siga a sinalização para o ponto oficial de táxi ou procure um balcão credenciado no terminal. Hóspedes podem pedir indicações de motoristas locais.",
+    "transTaxiTip": "Para chamar um táxi licenciado pelo aplicativo TAXI.RIO da Prefeitura, é preciso ter CPF para se cadastrar. Se chegar pelo Galeão, siga a sinalização para o ponto oficial de táxi ou procure um balcão credenciado no terminal.",
+    "transTrustedTaxiTitle": "Táxis de confiança para hóspedes.",
+    "transTrustedTaxiNote": "Os números de WhatsApp dos nossos motoristas de confiança estão na seção “Táxis de confiança” do manual do apartamento. Se precisar de um táxi antes do check-in, fale com a gente pela conversa da sua reserva no Airbnb.",
     "transAirportTaxi": "Galeão: táxis e locais de embarque ↗"
   }
 };
