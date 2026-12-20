@@ -710,6 +710,25 @@ const pepeForecastStrings = {
   }
 };
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], pepeForecastStrings[locale]);
+
+const guidePhotoStrings = {
+  "en": {
+    "guidePhotoEdit": "Resized",
+    "guidePhotoPepe": "Sunset over the surf at Praia do Pepê",
+    "guidePhotoGigoia": "Aerial view of Ilha da Gigóia surrounded by lagoon channels",
+    "guidePhotoCorcovado": "Christ the Redeemer above the city and Guanabara Bay",
+    "guidePhotoMac": "The circular MAC Niterói building in a black-and-white photo"
+  },
+  "pt": {
+    "guidePhotoEdit": "Redimensionada",
+    "guidePhotoPepe": "Pôr do sol sobre as ondas da Praia do Pepê",
+    "guidePhotoGigoia": "Vista aérea da Ilha da Gigóia, cercada pelos canais da lagoa",
+    "guidePhotoCorcovado": "Cristo Redentor acima da cidade e da Baía de Guanabara",
+    "guidePhotoMac": "O edifício circular do MAC Niterói em uma foto em preto e branco"
+  }
+};
+for (const locale of ["en", "pt"]) Object.assign(strings[locale], guidePhotoStrings[locale]);
+
 const languageButton = document.querySelector("#language");
 const pageType = document.body.dataset.page;
 const siteMenu = document.querySelector("#site-menu");
