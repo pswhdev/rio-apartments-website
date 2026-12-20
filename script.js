@@ -519,7 +519,7 @@ const redesignStrings = {
   "en": {
     "homeKicker": "JARDIM OCEÂNICO · RIO DE JANEIRO",
     "homeHeadline": "Two stays by <em>Praia do Pepê.</em>",
-    "homeLead": "Wake up to sea and mountain views in one of our two apartments facing Praia do Pepê, in Barra da Tijuca.",
+    "homeLead": "Take in the sea and mountain views from the balcony. Both apartments face Praia do Pepê in Barra da Tijuca.",
     "homeExplore": "Compare the apartments ↓",
     "homeMeta": "Two private apartments · Book on Airbnb",
     "homeHeroCaption": "Praia do Pepê seen from the apartment",
@@ -604,7 +604,7 @@ const redesignStrings = {
   "pt": {
     "homeKicker": "JARDIM OCEÂNICO · RIO DE JANEIRO",
     "homeHeadline": "Dois refúgios na <em>Praia do Pepê.</em>",
-    "homeLead": "Acorde com vista para o mar e as montanhas em um dos nossos dois apartamentos de frente para a Praia do Pepê, na Barra da Tijuca.",
+    "homeLead": "Da varanda, aproveite a vista para o mar e as montanhas. São dois apartamentos de frente para a Praia do Pepê, na Barra da Tijuca.",
     "homeExplore": "Compare os apartamentos ↓",
     "homeMeta": "Dois apartamentos inteiros · Reservas pelo Airbnb",
     "homeHeroCaption": "Vista da Praia do Pepê a partir do apartamento",
