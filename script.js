@@ -331,7 +331,7 @@ const guideInterfaceStrings={"en":{"galleryAirbnbBeach":"View Beach and Mountain
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], guideInterfaceStrings[locale]);
 const extraPlaceStrings={
   "en": {
-    "foodLead": "From coffee by the beach to dinner on Olegário Maciel, here are more places from Silvia’s guide. For the malls section below, plan to go beyond the immediate neighbourhood.",
+    "foodLead": "Find breakfast spots, beachfront kiosks and places for dinner near Praia do Pepê. The options at Rio Design Barra are farther from the apartments.",
     "coffeeGroup": "Breakfast, snacks & ice cream",
     "shoreGroup": "Kiosks on the beachfront",
     "dinnerGroup": "Lunch & dinner in the neighbourhood",
@@ -382,7 +382,7 @@ const extraPlaceStrings={
     "extraHortiLink": "See Hortifruti on the map ↗"
   },
   "pt": {
-    "foodLead": "Do café da manhã ao jantar, aqui vão mais lugares do guia da Silvia. As opções no Rio Design Barra ficam mais longe dos apartamentos.",
+    "foodLead": "Encontre lugares para tomar café, quiosques na orla e opções para jantar perto da Praia do Pepê. As opções no Rio Design Barra ficam mais longe dos apartamentos.",
     "coffeeGroup": "Café da manhã, lanches e sorvete",
     "shoreGroup": "Quiosques na orla",
     "dinnerGroup": "Almoço e jantar no bairro",
@@ -758,13 +758,6 @@ const sightPhotoStrings = {
 for (const locale of ["en", "pt"]) Object.assign(strings[locale], sightPhotoStrings[locale]);
 const guideExtrasStrings = {
   "en": {
-    "guideFoodPhotoDisclaimer": "Illustrative photos; they don’t show the restaurants or their dishes.",
-    "guideExtrasCaption0": "Coffee and croissant",
-    "guideExtrasAlt0": "A cup of coffee and a croissant with jam",
-    "guideExtrasCaption1": "Açaí bowl",
-    "guideExtrasAlt1": "Açaí topped with strawberries, bananas and granola",
-    "guideExtrasCaption2": "Pizza margherita",
-    "guideExtrasAlt2": "A Brazilian margherita pizza with a stuffed crust",
     "guideExtrasCaption3": "Surf at Postinho · Rio Pro 2016",
     "guideExtrasAlt3": "Miguel Pupo surfing at Postinho during the 2016 Rio Pro",
     "guideExtrasCaption4": "Praia dos Amores · Quebra-Mar",
@@ -773,13 +766,6 @@ const guideExtrasStrings = {
     "guideExtrasAlt5": "Waterside houses seen from the lagoon near Ilha da Gigóia"
   },
   "pt": {
-    "guideFoodPhotoDisclaimer": "Fotos ilustrativas: não mostram os restaurantes nem os pratos servidos neles.",
-    "guideExtrasCaption0": "Café e croissant",
-    "guideExtrasAlt0": "Xícara de café e croissant com geleia",
-    "guideExtrasCaption1": "Açaí na tigela",
-    "guideExtrasAlt1": "Açaí com morangos, bananas e granola",
-    "guideExtrasCaption2": "Pizza marguerita",
-    "guideExtrasAlt2": "Pizza marguerita brasileira com borda recheada",
     "guideExtrasCaption3": "Surfe no Postinho · Rio Pro 2016",
     "guideExtrasAlt3": "Miguel Pupo surfando no Postinho durante o Rio Pro de 2016",
     "guideExtrasCaption4": "Praia dos Amores · Quebra-Mar",
