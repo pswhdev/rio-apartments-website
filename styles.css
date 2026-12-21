@@ -1,0 +1,385 @@
+:root{--forest:#0d4746;--text:#173d3b;--mint:#dff1e6;--coral:#f97860;--sand:#f7f5ed;--muted:#607976}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0;color:var(--text);background:#fffefa;font-family:"DM Sans",system-ui,sans-serif}a{text-decoration:none;color:inherit}button{font:inherit}img{display:block;max-width:100%}.wrap{width:min(1160px,calc(100% - 64px));margin:auto}.skip{position:absolute;top:-120px;left:12px;background:white;padding:12px;z-index:100}.skip:focus{top:12px}a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:4px}header{position:sticky;top:0;z-index:10;background:#fffefa;border-bottom:1px solid #e5ece6}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-family:Outfit,sans-serif;font-weight:800;font-size:28px;letter-spacing:-1.7px;white-space:nowrap}.brand span{color:#319981}.brand b{color:var(--coral)}.nav-middle,.nav-right{display:flex;align-items:center;gap:30px}.nav-middle a{font-size:14px;font-weight:700}.nav-middle a:hover,.inline-link:hover{color:#279886}#language{border:0;background:none;cursor:pointer;font-weight:800;color:var(--text)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:16px 23px;border-radius:5px;font-size:14px;font-weight:800;transition:transform .2s,background .2s;white-space:nowrap}.btn:hover{transform:translateY(-2px)}.btn.dark{background:var(--forest);color:white;padding:12px 16px}.btn.coral{background:var(--coral);color:#173d3b}.btn.coral:hover{background:#ff967f}.btn.outline{border:1px solid #92bcb2;color:var(--forest);font-size:13px;padding:12px 15px}.hero{position:relative;isolation:isolate;min-height:680px;height:calc(95svh - 76px);max-height:850px;display:flex;align-items:center;color:white}.hero-photo,.hero-overlay{position:absolute;inset:0;z-index:-1}.hero-photo{background:url("./assets/beach-and-mountains/01-hero-mountain-view.webp") center/cover}.hero-overlay{background:linear-gradient(90deg,rgba(3,45,47,.82),rgba(3,43,45,.5) 60%,rgba(0,40,43,.14)),linear-gradient(0deg,rgba(0,40,43,.34),transparent 35%)}.hero-body{padding-bottom:35px}.kicker{font-size:12px;letter-spacing:2px;font-weight:800;color:#368f80}.kicker:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--coral);margin-right:13px}.kicker.light{color:#d9f3e8}.kicker.light:before{width:35px;height:2px;border-radius:0;vertical-align:middle}.hero h1{font-size:clamp(65px,9vw,124px);letter-spacing:-5px;line-height:.95;margin:30px 0 26px}.hero h1,.intro h2,.section-heading h2,.rio h2,.steps h2,.cta h2,h3{font-family:Outfit,system-ui,sans-serif}.hero h1 em,.intro em,.section-heading em,.rio em,.cta em{font-family:Georgia,serif;font-weight:400;letter-spacing:-2px}.hero h1 em,.cta h2 em{color:#bfe9d7}.hero-body>p{font-size:18px;line-height:1.8;max-width:560px}.hero-actions{display:flex;gap:24px;align-items:center;margin-top:32px}.hero-actions span{font-size:13px}.hero-base{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);display:flex;justify-content:space-between;font-size:11px;letter-spacing:2px;font-weight:800}.intro{padding-top:115px;padding-bottom:115px}.intro-grid{display:grid;grid-template-columns:1.25fr .75fr;align-items:end;gap:80px;margin-top:32px}.intro h2,.section-heading h2,.rio h2,.cta h2{font-size:clamp(42px,5vw,68px);line-height:1.1;letter-spacing:-2.5px;margin:0}.intro p,.section-heading p,.rio p{line-height:1.85;font-size:17px;color:var(--muted)}.inline-link{display:inline-block;font-weight:800;border-bottom:2px solid var(--coral);padding-bottom:10px;margin-top:12px}.stays{background:var(--sand);padding:105px 0}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:70px;margin-bottom:50px}.section-heading h2{margin-top:28px}.section-heading p{max-width:280px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}.card{background:white;border-radius:9px;overflow:hidden;box-shadow:0 12px 38px #244e4410}.photo{position:relative;aspect-ratio:1.38;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;transition:transform .3s}.card:hover img{transform:scale(1.04)}.chip{position:absolute;top:20px;left:20px;padding:11px 14px;background:#fffffff2;font-weight:800;font-size:11px;letter-spacing:1.3px}.card-body{padding:30px 33px}.card h3{display:flex;justify-content:space-between;gap:15px;font-size:27px;letter-spacing:-.7px;margin:0 0 12px}.card h3 span{color:#319981}.card-body p{color:var(--muted);font-size:15px;line-height:1.75;min-height:55px}.card-bottom{border-top:1px solid #e1ebe5;padding-top:20px;display:flex;align-items:center;justify-content:space-between;gap:12px}.card-bottom small,.disclaimer{color:var(--muted);font-size:12px}.disclaimer{margin:22px 0 0}.rio{display:grid;grid-template-columns:1fr 1fr;min-height:570px;background:#e0f0e6}.rio-photo{background:url("./assets/beach-and-mountains/09-ocean-panorama.webp") center/cover}.rio-content{padding:90px clamp(28px,6vw,110px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.rio h2{margin:25px 0}.rio p{max-width:480px}.steps{padding-top:115px;padding-bottom:120px}.steps h2{font-size:clamp(42px,5vw,60px);letter-spacing:-2px;margin:22px 0 58px}.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:38px}.steps-grid>div{border-top:1px solid #afc6bb;padding-top:23px}.steps-grid small{color:#2b9181;font-weight:800}.steps-grid h3{font-size:28px;margin:23px 0 12px}.steps-grid p{color:var(--muted);line-height:1.7}.cta{padding:85px 0;background:var(--forest);color:white}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:35px}.cta h2{margin-top:24px}footer{background:#093d3c;color:#e1f1e8}.footer{min-height:130px;display:flex;align-items:center;justify-content:space-between;gap:24px}.footer .brand span{color:#9bdcc4}.footer p,footer small{font-size:13px}@media(max-width:950px){.nav-middle{gap:16px}.nav-book{display:none}.intro-grid{gap:35px}.card-bottom{align-items:flex-start;flex-direction:column}.rio-content{padding:75px 35px}}@media(max-width:700px){.wrap{width:calc(100% - 38px)}.nav{height:68px}.brand{font-size:25px}.nav-middle{display:none}.hero{min-height:710px;height:auto}.hero h1{font-size:clamp(61px,14vw,88px);letter-spacing:-3px}.hero-body>p{font-size:16px}.hero-actions{align-items:flex-start;flex-direction:column;gap:14px}.hero-base span{display:none}.intro,.steps{padding:75px 0}.intro-grid,.cards,.rio,.steps-grid{grid-template-columns:1fr}.intro-grid{gap:22px}.intro h2,.section-heading h2,.rio h2,.cta h2{font-size:clamp(42px,10vw,58px)}.stays{padding:75px 0}.section-heading{display:block;margin-bottom:35px}.section-heading p{margin-top:24px}.card-body{padding:25px}.card h3{font-size:24px}.rio-photo{min-height:350px}.rio-content{padding:75px 24px}.steps h2{margin-bottom:40px}.steps-grid{gap:30px}.cta{padding:70px 0}.cta-inner{align-items:flex-start;flex-direction:column}footer .footer{min-height:auto;padding:35px 0;align-items:flex-start;flex-direction:column}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+/* Beach and Mountains Rio photographic gallery */
+.gallery-section{padding:95px 0;background:#fffefa}
+.gallery-section h2{font-family:Outfit,system-ui,sans-serif;font-size:clamp(36px,4.8vw,62px);line-height:1.1;letter-spacing:-2px;margin:25px 0 14px}
+.gallery-section h2 em{font-family:Georgia,serif;font-weight:400}
+.gallery-section> .wrap>p{color:var(--muted);line-height:1.8;max-width:650px}
+.apartment-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:33px 0 32px}
+.apartment-gallery figure{position:relative;margin:0;aspect-ratio:1.25;overflow:hidden;border-radius:7px;background:#e3eee8}
+.apartment-gallery figure.gallery-featured{grid-column:span 2;grid-row:span 2;aspect-ratio:auto;min-height:380px}
+.apartment-gallery img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.apartment-gallery figure:hover img{transform:scale(1.04)}
+.apartment-gallery figcaption{position:absolute;bottom:0;left:0;right:0;color:white;font-weight:700;font-size:12px;padding:32px 14px 12px;background:linear-gradient(transparent,rgba(5,38,40,.7))}
+@media(max-width:700px){.gallery-section{padding:75px 0}.apartment-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.apartment-gallery figure.gallery-featured{min-height:270px}.apartment-gallery figcaption{font-size:11px;padding:28px 9px 9px}}
+
+/* Photo gallery interactions */
+.photo-link{display:block;cursor:pointer}
+.photo-cta{position:absolute;bottom:18px;right:18px;background:#fffefa;color:var(--forest);padding:11px 15px;border-radius:5px;font-size:13px;font-weight:800;box-shadow:0 4px 15px #0002}
+.gallery-hint{font-size:14px;color:var(--muted);margin:-15px 0 30px}
+.apartment-gallery figure{cursor:zoom-in}
+.apartment-gallery figure:focus-visible{outline:4px solid var(--coral);outline-offset:3px}
+.photo-lightbox{position:fixed;inset:0;max-width:100vw;max-height:100vh;width:100vw;height:100vh;margin:0;padding:24px;border:0;background:rgba(5,28,30,.96);color:white}
+.photo-lightbox::backdrop{background:rgba(5,28,30,.96)}
+.photo-lightbox[open]{display:grid;place-items:center}
+.lightbox-inner{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;gap:14px}
+.lightbox-figure{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;max-width:calc(100vw - 160px);height:100%;gap:14px}
+.lightbox-figure img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain}
+.lightbox-figure figcaption{display:flex;justify-content:space-between;gap:30px;width:100%;font-size:14px}
+.lightbox-arrow,.lightbox-close{border:0;background:#ffffff26;color:white;cursor:pointer;border-radius:50%;display:grid;place-items:center}
+.lightbox-arrow{width:48px;height:48px;flex:0 0 48px;font-size:38px;line-height:1}
+.lightbox-close{position:absolute;top:2px;right:2px;width:44px;height:44px;font-size:30px;z-index:1}
+.lightbox-arrow:hover,.lightbox-close:hover{background:#ffffff4d}
+@media(max-width:700px){.photo-lightbox{padding:10px}.lightbox-inner{gap:4px}.lightbox-figure{max-width:calc(100vw - 92px)}.lightbox-arrow{width:40px;height:40px;flex-basis:40px;font-size:32px}.lightbox-figure img{max-height:calc(100vh - 140px)}.lightbox-figure figcaption{gap:12px;font-size:12px}}
+
+/* Alternate galleries slightly to distinguish the two properties. */
+.gallery-section-alt{background:var(--sand)}
+
+/* Jardim Oceânico neighbourhood guide */
+.local-guide,.local-stops{scroll-margin-top:82px}
+.intro-links{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:baseline}
+.local-feature{min-height:480px}
+.local-stops{padding-top:clamp(54px,8vw,95px);padding-bottom:clamp(55px,8vw,95px)}
+.local-heading{font-family:Outfit,system-ui,sans-serif;font-size:clamp(34px,5vw,53px);letter-spacing:-.04em;margin:14px 0 10px;line-height:1.08}
+.local-intro{max-width:620px;color:var(--muted);line-height:1.7;margin-bottom:28px}
+.local-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.local-card{display:flex;flex-direction:column;align-items:flex-start;background:#fffefa;border:1px solid #d6e5db;border-radius:12px;padding:clamp(19px,3vw,34px)}
+.local-meta{display:flex;align-items:center;gap:10px;color:var(--forest);font-size:11px;letter-spacing:.11em;font-weight:800}
+.local-meta span:first-child{display:grid;place-items:center;min-width:32px;height:32px;border-radius:50%;background:#e0f0e6;letter-spacing:0}
+.local-card h3,.local-plan h3{margin:15px 0 7px;font-size:clamp(21px,3vw,28px);line-height:1.15}
+.local-card p,.local-plan p{color:var(--muted);line-height:1.7;margin:0 0 16px}
+.local-card .inline-link{margin-top:auto}
+.local-plan{margin-top:24px;padding:22px clamp(19px,3vw,34px);border-left:4px solid var(--coral);background:#e0f0e6;border-radius:0 10px 10px 0}
+.local-plan h3{margin-top:0}
+.local-plan p{margin-bottom:0}
+@media(max-width:620px){.local-grid{grid-template-columns:1fr}.local-feature .rio-photo{min-height:235px}.local-feature .rio-content{padding-top:46px;padding-bottom:48px}}
+
+.local-picks{list-style:none;padding:0;margin:0 0 17px;width:100%;display:grid;gap:8px}
+.local-picks li{border-left:2px solid #c8ded3;padding-left:12px;line-height:1.55}
+.local-picks a,.local-resource a{font-weight:750;color:var(--forest);text-decoration:underline;text-underline-offset:3px}
+.local-picks span{display:block;color:var(--muted);font-size:.92em}
+.local-extras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.local-extras .local-plan{margin:0}
+.local-market{border-left-color:var(--forest)}
+.local-market .inline-link{display:inline-block;margin-top:12px}
+@media(max-width:620px){.local-extras{grid-template-columns:1fr}}
+
+/* Practical transport for Rio guests */
+.transport-section{scroll-margin-top:82px;padding:clamp(54px,8vw,95px) 0;background:#eaf3ed}
+.transport-grid .local-card h3{margin-top:0}
+.transport-grid .transport-metro{border-left:4px solid var(--forest)}
+.transport-links{list-style:none;padding:0;margin:auto 0 0;display:grid;gap:8px;line-height:1.55}
+.transport-links a{color:var(--forest);font-weight:750;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.transport-links a:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+
+/* Keep the main destinations visible without a menu tap. */
+.nav-middle { gap: clamp(14px, 2.4vw, 29px); }
+.nav-middle a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0 2px; white-space: nowrap;
+  text-underline-offset: .35em;
+}
+.nav-middle a:hover, .nav-middle a[aria-current="location"] {
+  color: var(--forest); text-decoration: underline; text-decoration-thickness: 2px;
+}
+#rio, #local-guide-stops, #transport { scroll-margin-top: 12px; }
+@media (max-width: 700px) {
+  html { scroll-padding-top: 114px; }
+  .nav {
+    height: auto; display: grid; grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "brand language" "destinations destinations";
+    grid-template-rows: 62px minmax(49px, auto);
+    column-gap: 12px; row-gap: 0;
+  }
+  .nav .brand { grid-area: brand; justify-self: start; }
+  .nav-right { grid-area: language; }
+  .nav-middle {
+    grid-area: destinations; align-self: stretch; display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px;
+    border-top: 1px solid #e5ece6;
+  }
+  .nav-middle a { min-height: 44px; padding: 0; font-size: clamp(12px, 3.65vw, 14px); }
+  .nav-middle .nav-about { display: none; }
+}
+
+/* Let long gallery booking labels wrap on the narrowest phones. */
+.gallery-section .btn { max-width: 100%; white-space: normal; text-align: center; }
+
+/* Practical links and outings around Rio Stays. */
+#sports,#food,#shopping,#day-planner,#sights{scroll-margin-top:12px}
+.local-jump-nav{display:flex;flex-wrap:wrap;gap:8px;padding:18px 0}
+.local-jump-nav a{min-height:44px;display:inline-flex;align-items:center;padding:8px 13px;border:1px solid #c8ded3;border-radius:30px;font-size:13px;font-weight:750;color:var(--forest);background:#f4faf6}
+.local-jump-nav a:hover,.local-jump-nav a:focus-visible{background:var(--mint);text-decoration:underline;text-underline-offset:3px}
+.local-extras-single{display:block}
+.outdoor-section{padding:clamp(48px,7vw,85px) 0}
+.sports-section,.weather-section{background:#eaf3ed}
+.shopping-section{background:var(--sand)}
+.outdoor-card{min-width:0}
+.outdoor-card h3,.outdoor-card h4{margin:0 0 9px;font-size:clamp(20px,3vw,25px);line-height:1.16;font-family:Outfit,system-ui,sans-serif}
+.outdoor-card .outdoor-location{color:var(--forest);font-size:11px;font-weight:800;letter-spacing:.08em;margin-bottom:8px}
+.sports-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.outdoor-note{margin:22px 0 0;padding:16px 19px;background:#dfeee4;border-left:3px solid var(--forest);line-height:1.65;border-radius:0 8px 8px 0;color:var(--text)}
+.outdoor-note p{margin:0 0 5px}
+.outdoor-note a,.weather-links a{font-weight:750;color:var(--forest);text-decoration:underline;text-underline-offset:3px}
+.sights-city{font-size:29px;margin:27px 0 14px}
+.sights-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.weather-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px}
+.weather-card iframe{display:block;width:100%;height:220px;border:0;border-radius:6px;margin:10px 0;background:#f8faf8}
+.weather-links{display:grid;gap:8px}
+@media(max-width:950px){.sights-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.sports-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.weather-grid{grid-template-columns:1fr}}
+@media(max-width:620px){.sports-grid,.sights-grid{grid-template-columns:1fr}}
+
+/* More neighbourhood places, grouped by the kind of outing. */
+.dining-group + .dining-group { margin-top: 29px; }
+.dining-group .sights-city { margin: 0 0 13px; }
+.coastal-outing h4 { margin: 0 0 6px; font-size: 19px; }
+
+/* Guest feedback from public Airbnb listings; no personal identifiers. */
+#guest-reviews{scroll-margin-top:12px}
+.reviews-section{background:#eaf3ed}
+.reviews-jump{margin:0 0 18px}
+.review-card h3{margin:0 0 8px;font-size:clamp(23px,3vw,30px);line-height:1.15}
+.review-card .review-score{margin:0 0 12px;color:var(--forest);font-weight:800}
+.review-points{margin:0 0 18px;padding-left:1.2em;line-height:1.65;color:var(--muted)}
+.review-points li+li{margin-top:7px}
+.review-card .inline-link{margin-top:auto}
+.review-source-date{margin:16px 0 0;color:var(--muted);font-size:13px}
+
+/* Full section menu, in addition to the three persistent mobile shortcuts. */
+#booking{scroll-margin-top:12px}
+.nav-right { gap: clamp(8px, 1.65vw, 22px); }
+.site-menu{position:relative}
+.site-menu summary{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;padding:0 12px;border:1px solid #c8ded3;border-radius:6px;
+  background:#f4faf6;color:var(--forest);font-size:14px;font-weight:800;
+  list-style:none;cursor:pointer;white-space:nowrap;user-select:none
+}
+.site-menu summary::-webkit-details-marker{display:none}
+.site-menu summary::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.site-menu[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.site-menu summary:hover,.site-menu[open] summary{background:var(--mint)}
+.site-menu summary:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.site-menu-panel{
+  position:absolute;z-index:2;right:0;top:calc(100% + 9px);
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;
+  width:min(660px,calc(100vw - 32px));max-height:min(67vh,580px);overflow:auto;
+  padding:18px;border:1px solid #d6e5db;border-radius:12px;
+  background:#fffefa;box-shadow:0 16px 38px #0f393326;color:var(--text)
+}
+.site-menu:not([open]) .site-menu-panel{display:none}
+.site-menu-heading{margin:0 0 7px;padding:0 8px;color:var(--forest);font-weight:850;font-size:13px}
+.site-menu-group ul{list-style:none;margin:0;padding:0}
+.site-menu-group a{display:flex;align-items:center;min-height:44px;padding:6px 8px;border-radius:6px;font-size:14px;line-height:1.28}
+.site-menu-group a:hover,.site-menu-group a[aria-current="location"]{background:var(--mint);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:850px){.site-menu-panel{width:min(580px,calc(100vw - 40px));gap:11px}}
+@media(max-width:600px){.site-menu-panel{grid-template-columns:repeat(2,minmax(0,1fr));width:calc(100vw - 38px);max-height:calc(85svh - 65px);padding:13px}}
+
+/* Editorial Rio Stays redesign. The homepage is for choosing a stay; the guide lives separately. */
+.redesign{--paper:#fbf9f2;--cream:#f4efe4;--red-accent:#a44431;--ink:#163c39;--line:#d5e0d4;background:var(--paper);color:var(--ink)}
+.redesign .wrap{width:min(1160px,calc(100% - 64px))}
+.redesign .site-top{background:#fffcf6;border-bottom-color:#e4e6d9}
+.redesign .nav .brand,.redesign .footer-brand{display:inline-flex;align-items:baseline;gap:0;letter-spacing:-.08em}
+.redesign .brand .brand-mark{color:inherit;margin-right:5px;font-weight:650;font-size:.81em}
+.redesign .nav-middle a[aria-current="page"]{color:var(--forest);text-decoration:underline;text-decoration-thickness:2px}
+.redesign .nav-right #language{min-height:44px;padding:0 6px}
+.redesign .nav-middle a{border-radius:4px}
+.redesign :is(#top,#about,#apartments,#guest-reviews,#booking){scroll-margin-top:12px}
+.red-eyebrow{margin:0 0 15px;color:var(--forest);font-size:11px;font-weight:800;letter-spacing:.18em;line-height:1.55;text-transform:uppercase}
+.red-eyebrow::before{content:"";display:inline-block;width:7px;height:7px;margin:0 10px 1px 0;border-radius:50%;background:#c76650}
+.red-hero{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:clamp(28px,5vw,81px);padding:clamp(36px,6vw,88px) 0}
+.red-hero-copy{padding:10px 0 15px}
+.red-hero h1,.red-heading,.red-page-heading{font-family:Outfit,system-ui,sans-serif;font-weight:700;color:var(--ink);letter-spacing:-.06em;line-height:1.02;margin:0}
+.red-hero h1{font-size:clamp(48px,6.35vw,94px);max-width:620px}
+.red-hero h1 em{font-family:Georgia,serif;color:#2d6c61;font-weight:400;letter-spacing:-.075em}
+.red-hero-lead,.red-section-lead{font-size:clamp(15px,1.6vw,18px);line-height:1.65;color:#42615b}
+.red-hero-lead{max-width:430px;margin:23px 0 26px}
+.red-hero-meta{margin:14px 0 0;font-size:12px;color:#496862}
+.red-hero-photo{margin:0;position:relative;min-width:0;overflow:hidden;border-radius:16px;background:#dce7dc}
+.red-hero-photo img{width:100%;height:auto;aspect-ratio:1.05;object-fit:cover;object-position:55% 52%}
+.red-hero-photo figcaption{position:absolute;inset:auto 0 0;color:#fff;padding:19px 16px 13px;background:linear-gradient(transparent,rgba(6,36,32,.76));font-size:12px;line-height:1.35}
+.red-button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 16px;border:1px solid transparent;border-radius:7px;font-size:14px;font-weight:800;text-align:center;line-height:1.35}
+.red-primary{background:var(--forest);color:white}
+.red-primary:hover{background:#205d53}
+.red-outline{color:var(--forest);border-color:#8aaea0;background:#fffcf8}
+.red-outline:hover{background:#e8f1e7}
+.red-homes{background:#edf3e9;padding:clamp(42px,6vw,76px) 0 clamp(52px,7vw,87px)}
+.red-heading{font-size:clamp(34px,4.55vw,59px)}
+.red-section-lead{max-width:665px;margin:12px 0 24px}
+.property-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:27px}
+.property-card{overflow:hidden;background:#fffcf6;border:1px solid #d6e0d3;border-radius:14px;min-width:0}
+.property-photo{display:block;position:relative;overflow:hidden;aspect-ratio:1.65;background:#deebe1}
+.property-photo:focus-visible{outline-offset:-4px;z-index:1}
+.property-photo img{width:100%;height:100%;object-fit:cover;transition:transform .28s}
+.property-photo:hover img{transform:scale(1.035)}
+.property-copy{padding:clamp(18px,3vw,34px);display:flex;flex-direction:column;align-items:flex-start;height:auto}
+.property-copy .red-eyebrow{margin-bottom:8px;letter-spacing:.12em}
+.property-copy h3{margin:0;font:700 clamp(25px,3.2vw,41px)/1.07 Outfit,system-ui,sans-serif;letter-spacing:-.045em}
+.property-description{color:#42615b;line-height:1.6;margin:11px 0 14px;max-width:410px;min-height:3.2em}
+.property-facts{list-style:none;padding:0;margin:0 0 20px;display:flex;flex-wrap:wrap;gap:7px}
+.property-facts li{padding:5px 8px;border-radius:20px;background:#edf3e9;color:#244b42;font-size:12px;font-weight:700}
+.property-actions{display:flex;flex-wrap:wrap;gap:8px}
+.rating-section{padding:clamp(44px,6vw,80px) 0;background:#fffcf7}
+.rating-wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:35px;align-items:start}
+.rating-list{border-top:1px solid var(--line)}
+.rating-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
+.rating-item h3{margin:0 0 5px;font-size:20px;line-height:1.12}
+.rating-item span{font-size:14px;color:#42615b}
+.rating-list>small{display:block;margin-top:10px;color:#496862}
+.red-guide-teaser{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);align-items:stretch;overflow:hidden;border-radius:16px;background:var(--cream);margin:clamp(33px,6vw,75px) auto}
+.red-guide-teaser img{width:100%;height:100%;min-height:220px;object-fit:cover;object-position:center}
+.red-guide-teaser>div{padding:clamp(22px,4.8vw,60px)}
+.red-guide-teaser .red-heading{font-size:clamp(30px,4.2vw,50px)}
+.red-footer{padding:36px 0;background:#0d3e3b;color:#eff8ef}
+.red-footer-inner{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.red-footer .footer-brand span{color:#a7dfca}
+.red-footer p,.red-footer small{font-size:13px;color:#deeee4}
+.footer-links{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:6px 17px}
+.footer-links a{padding:7px 0;font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.red-footer-meta{grid-column:1 / -1;border-top:1px solid #567d71;padding-top:13px;display:flex;justify-content:space-between;gap:13px}
+.page-intro{padding:clamp(36px,6vw,76px) 0 clamp(18px,3vw,32px)}
+.page-back{display:inline-block;padding:8px 0 13px;color:var(--forest);font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.red-page-heading{font-size:clamp(43px,8vw,87px)}
+.page-intro .red-section-lead{margin-bottom:13px}
+.page-guide .local-jump-nav{border-top:1px solid var(--line);padding:15px 0 10px}
+.page-guide .local-stops{padding-top:37px}
+.photo-page-jumps{display:flex;flex-wrap:wrap;gap:9px;margin-top:13px}
+.page-photos .gallery-section{padding-top:clamp(35px,5.25vw,70px)}
+.page-photos .gallery-section h2{margin-top:0}
+@media(max-width:850px){
+  .red-hero{gap:26px}
+  .redesign .wrap{width:calc(100% - 42px)}
+}
+@media(max-width:700px){
+  .red-hero,.property-grid,.rating-wrap{grid-template-columns:1fr}
+  .red-hero{gap:16px;padding-top:30px}
+  .red-hero-copy{padding-bottom:0}
+  .red-hero h1{font-size:clamp(43px,10.5vw,69px)}
+  .red-hero-lead{margin:14px 0 19px}
+  .red-hero-photo img{aspect-ratio:1.62}
+  .red-hero-photo figcaption{font-size:11px}
+  .property-description{min-height:auto}
+  .rating-wrap{gap:11px}
+  .red-guide-teaser{grid-template-columns:1fr}
+  .red-guide-teaser img{max-height:210px;min-height:0;aspect-ratio:2}
+  .red-footer-inner{grid-template-columns:1fr;gap:11px}
+  .footer-links{justify-content:flex-start}
+  .rating-item a{flex-shrink:0;font-size:13px}
+}
+@media(max-width:400px){
+  .redesign .wrap{width:calc(100% - 30px)}
+  .rating-item{align-items:flex-start;flex-direction:column;gap:6px}
+  .red-footer-meta{flex-wrap:wrap}
+}
+
+/* Listing names are preserved as written on Airbnb; allow normal wrapping. */
+.property-copy h3{font-size:clamp(23px,3vw,35px)}
+.photo-page-jumps .red-button{max-width:100%;text-align:left;overflow-wrap:anywhere}
+.page-photos .gallery-section h2{max-width:880px}
+.rating-item h3{font-size:18px}
+
+/* Secondary return controls sit at the end of each content section. */
+.section-end{display:flex;justify-content:flex-end;margin-top:clamp(20px,3vw,34px)}
+.section-return{font-size:13px;font-weight:700}
+.section-return:focus-visible{outline-color:var(--forest)}
+
+/* Fragment targets keep keyboard position without outlining an entire section. */
+/* Keep keyboard focus clear without outlining whole sections on pointer jumps. */
+.redesign :is(main,section,nav)[tabindex="-1"]:focus{outline:none}
+.redesign :is(a[href],button,summary,[role="button"]):focus:not(:focus-visible){outline:none}
+.redesign :where(a[href],button,summary,[role="button"]):focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+.redesign :is(h1,h2,h3)[tabindex="-1"]:focus-visible{text-decoration:underline;text-decoration-color:var(--forest);text-underline-offset:.18em;outline:none}
+.city-forecast{margin-top:20px;padding-top:12px;border-top:1px solid var(--line)}
+.city-forecast summary{min-height:44px;padding:10px 0;color:var(--forest);font-size:14px;font-weight:700;cursor:pointer}
+.city-forecast summary:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+
+/* Compact beach forecast; show all three days without horizontal scrolling. */
+.pepe-weather-panel{margin:0 0 16px}
+.pepe-weather-intro{margin:5px 0 12px}
+.pepe-weather-status{margin:8px 0 13px;color:#496862;font-size:13px}
+.pepe-days{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(4px,1vw,10px)}
+.pepe-days[hidden]{display:none}
+.pepe-day{min-width:0;display:grid;justify-items:center;align-content:start;gap:4px;padding:12px 3px 11px;background:#eff7f3;border:1px solid #d5e6db;border-radius:11px;text-align:center}
+.pepe-day.is-today{background:#fff5da;border-color:#ecdcae}
+.pepe-day-name{font-weight:800;line-height:1.15;font-size:clamp(11px,1.3vw,14px);color:var(--ink)}
+.pepe-day time,.pepe-rain{color:#3f625a;font-size:clamp(10px,1vw,12px);white-space:nowrap}
+.pepe-conditions{width:34px;height:34px;margin:2px 0;color:#3c7168}
+.pepe-conditions .sun{stroke:#a26318}
+.pepe-conditions .rain{stroke:#2c6e8d}
+.pepe-temps{display:flex;align-items:baseline;justify-content:center;gap:3px;white-space:nowrap}
+.pepe-temps strong{font:700 clamp(16px,2.1vw,24px)/1 Outfit,system-ui,sans-serif;color:var(--ink)}
+.pepe-temps span{font-size:clamp(11px,1.4vw,14px);font-weight:650;color:#496862}
+.pepe-weather-panel .pepe-weather-note{font-size:11px;line-height:1.5;margin:9px 0 0;color:#496862}
+.pepe-weather-note a{text-decoration:underline;text-underline-offset:2px}
+
+/* The booking menu lands on two clearly labeled listings, not the footer. */
+.redesign .red-booking{border-top:1px solid var(--line);padding:clamp(28px,5vw,56px) 0}
+.red-booking .red-heading{font-size:clamp(33px,4.4vw,48px)}
+.booking-listings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.booking-listing{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:8px;min-width:0;padding:16px 18px;border:1px solid #c5dcd0;border-radius:10px;background:#fffcf8;color:var(--ink);font-weight:750}
+.booking-listing:hover{border-color:#629a86;background:#e8f1e7}
+.booking-airbnb{font-size:13px;font-weight:800;color:var(--forest);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.booking-listings{grid-template-columns:1fr}}
+
+/* Place photography stays in the guide, not on the apartment-first homepage. */
+.guide-photo{margin:0 0 15px;min-width:0}
+.guide-photo img{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;display:block;border-radius:9px;background:#dce7dc}
+.guide-photo figcaption{text-align:right;font-size:11px;line-height:1.45;color:#496862;margin:5px 0 0}
+.guide-photo figcaption a{text-decoration:underline;text-underline-offset:2px}
+.guide-photo-pepe-sunset img{object-position:center 55%}
+.guide-photo-ilha-da-gigoia img{object-position:center 52%}
+.guide-photo-cristo-redentor img{object-position:center 53%}
+.guide-photo-mac-niteroi img{object-position:center 48%}
+
+/* Match the image and credit treatment across every attraction. */
+.sight-card .guide-photo{margin:0 0 11px}
+.sight-card .guide-photo img{aspect-ratio:16/10}
+.sight-card .guide-photo figcaption{text-align:left}
+.sight-card .guide-photo-pao-de-acucar img{object-position:center 37%}
+.coastal-photo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:12px 0 13px}
+.coastal-photo-pair .guide-photo{margin:0}
+.coastal-photo-pair .guide-photo figcaption{text-align:left}
+.coastal-photo-pair .guide-photo figcaption a{font-weight:500}
+.coastal-beach-label{display:block;color:var(--ink);font-size:13px;font-weight:800}
+@media(max-width:480px){.coastal-photo-pair .guide-photo img{aspect-ratio:4/3}}
+
+/* Three contextual photos per section, separate from venue and operator cards. */
+.guide-photo-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 25px}
+.guide-photo-strip .guide-photo{margin:0;min-width:0}
+.guide-photo-strip .guide-photo img{aspect-ratio:16/9}
+.guide-photo-strip .guide-photo figcaption{text-align:left}
+.local-photo-label{display:block;color:var(--ink);font-size:13px;font-weight:800;margin-bottom:1px}
+.guide-photo-postinho-surf img{object-position:center 42%}
+@media(max-width:570px){
+  .guide-photo-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 10px}
+  .guide-photo-strip .guide-photo:first-child{grid-column:1 / -1}
+  .guide-photo-strip .guide-photo:first-child img{max-height:168px}
+  .guide-photo-strip .guide-photo:not(:first-child) img{aspect-ratio:4/3}
+}
+
+.guide-food-photo-note{font-size:13px;color:#496862;margin:-8px 0 10px}
+.guide-photo-credits{padding:10px 0 25px;color:#496862;font-size:13px}
+.guide-photo-credits summary{width:fit-content;padding:11px 1px;cursor:pointer;color:var(--forest);font-weight:750}
+.guide-photo-credits summary:focus-visible{outline:2px solid var(--forest);outline-offset:4px}
+.guide-photo-credits p{margin:0 0 10px;line-height:1.55}
+.guide-photo-credits ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 25px}
+.guide-photo-credits li{padding-top:8px;border-top:1px solid var(--line);line-height:1.45}
+.guide-photo-credits li strong,.guide-photo-credits li span{display:block}
+.guide-photo-credits a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){.guide-photo-credits ul{grid-template-columns:1fr}}
+
+/* Decorative category icons, not business logos. */
+.guide-icon-library{position:absolute;overflow:hidden;pointer-events:none}
+.guide-card-title{display:flex;align-items:center;gap:10px;margin:0 0 9px;min-width:0}
+.outdoor-card .guide-card-title :is(h3,h4){margin:0;min-width:0}
+.guide-card-icon{display:inline-grid;place-items:center;flex:0 0 35px;width:35px;height:35px;border-radius:9px;color:#0d5147;background:#e6f4eb}
+.food-card .guide-card-icon{background:#f8ecd9;color:#7a491e}
+.guide-photo-futevolei-horizontal img{object-position:center 47%}
+
+/* Use the whole header as the menu's anchor so its panel stays within the viewport. */
+.redesign .nav{position:relative}
+.redesign .site-menu{position:static}
+.redesign .site-menu-panel{right:0;top:calc(100% + 6px);width:min(660px,100%);overscroll-behavior:contain}
+@media(max-width:850px){.redesign .site-menu-panel{width:min(580px,100%);max-height:min(67vh,calc(100svh - 126px))}}
+@media(max-width:600px){.redesign .site-menu-panel{width:100%;max-height:calc(100svh - 126px)}}
+.guide-index-label{flex-basis:100%;margin:0 0 2px;color:var(--forest);font-size:13px;font-weight:800}

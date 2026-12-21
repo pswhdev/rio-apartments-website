@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d4746">
+<meta name="description" content="Compare two vacation rentals overlooking Praia do Pepê in Barra da Tijuca, Rio de Janeiro. See the apartments and check availability on Airbnb.">
+<title>Apartments by Praia do Pepê, Rio de Janeiro | RioStays</title>
+<link rel="canonical" href="https://pswhdev.github.io/rio-apartments-website/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css?v=link-audit-1">
+<script>
+(() => {
+  const section = location.hash.slice(1);
+  const target = ["rio","local-guide-stops","sports","food","shopping","day-planner","sights","transport"].includes(section) ? "guide.html" :
+    ["beach-gallery","pepe-gallery"].includes(section) ? "photos.html" : "";
+  if (target) location.replace(new URL("./" + target + location.hash, location.href));
+})();
+</script>
+<script src="./script.js?v=link-audit-1" defer></script>
+</head>
+<body class="redesign page-home" data-page="home">
+<a href="#main" class="skip" data-t="skipLabel">Skip to content</a>
+<header class="site-top"><nav class="wrap nav" aria-label="Main navigation">
+  <a class="brand" href="./index.html" aria-label="Rio Stays"><span class="brand-mark" aria-hidden="true">✳</span>rio<span>stays</span><b>.</b></a>
+  <div class="nav-middle">
+    <a href="#apartments" data-page-current="true" data-t="topApartments">Apartments</a>
+    <a href="#guest-reviews" data-t="topReviews">Reviews</a>
+    <a href="./guide.html" data-t="topGuide">Local guide</a>
+  </div>
+  <div class="nav-right"><details class="site-menu" id="site-menu">
+  <summary id="site-menu-trigger" aria-controls="site-menu-panel"><span data-t="fullMenu">Menu</span></summary>
+  <div class="site-menu-panel" id="site-menu-panel" role="group" aria-label="All site sections">
+    <div class="site-menu-group">
+      <p class="site-menu-heading" data-t="menuStays">Staying with us</p>
+      <ul><li><a href="./index.html#top" data-t="menuHome">Home</a></li>
+          <li><a href="./index.html#about" data-t="menuAbout">About Rio Stays</a></li>
+          <li><a href="./index.html#apartments" data-t="menuApartments">Apartments</a></li>
+          <li><a href="./photos.html#beach-gallery" data-t="menuBeachGallery">Photos: Sea and Mountain View Pepe Beach Rio de Janeiro</a></li>
+          <li><a href="./photos.html#pepe-gallery" data-t="menuPepeGallery">Photos: Pepe Beach with panoramic ocean and mountain views</a></li>
+          <li><a href="./index.html#guest-reviews" data-t="menuReviews">Guest reviews</a></li>
+          <li><a href="./index.html#booking" data-t="menuBooking">How to book</a></li></ul>
+    </div>
+    <div class="site-menu-group">
+      <p class="site-menu-heading" data-t="menuNeighbourhood">Jardim Oceânico</p>
+      <ul><li><a href="./guide.html#rio" data-t="menuAround">Around Pepê</a></li>
+          <li><a href="./guide.html#local-guide-stops" data-t="menuBeach">Beach &amp; lagoon</a></li>
+          <li><a href="./guide.html#sports" data-t="menuSports">Activities &amp; sports</a></li>
+          <li><a href="./guide.html#food" data-t="menuFood">Where to eat</a></li>
+          <li><a href="./guide.html#shopping" data-t="menuShopping">Shopping</a></li></ul>
+    </div>
+    <div class="site-menu-group">
+      <p class="site-menu-heading" data-t="menuPlan">Plan your day</p>
+      <ul><li><a href="./guide.html#day-planner" data-t="menuForecast">Weather &amp; tides</a></li>
+          <li><a href="./guide.html#sights" data-t="menuSights">Rio &amp; Niterói attractions</a></li>
+          <li><a href="./guide.html#transport" data-t="menuTransport">Transport</a></li></ul>
+    </div>
+  </div>
+</details><button id="language" type="button" aria-label="Mudar para português">🌐 <span id="language-label">PT</span></button></div>
+</nav></header>
+<main id="main">
+<section class="red-hero wrap" id="top" tabindex="-1" aria-labelledby="home-title">
+  <div class="red-hero-copy" id="about">
+    <p class="red-eyebrow" data-t="homeKicker">JARDIM OCEÂNICO · RIO DE JANEIRO</p>
+    <h1 id="home-title" data-html="homeHeadline">Two stays by <em>Praia do Pepê.</em></h1>
+    <p class="red-hero-lead" data-t="homeLead">It’s easy to lose track of time here: you head out for a walk along the waterfront and end up staying until late afternoon. That’s the Rio we’d love to share with you.</p>
+    <a href="#apartments" class="red-button red-primary" data-t="homeExplore">Compare the apartments ↓</a>
+    <p class="red-hero-meta" data-t="homeMeta">Two private apartments · Book on Airbnb</p>
+  </div>
+  <figure class="red-hero-photo">
+    <img src="./assets/beach-and-mountains/09-ocean-panorama.webp" alt="Panoramic view of the coastline and mountains from Beach and Mountains Rio" data-alt="homeImageAlt" fetchpriority="high" decoding="async">
+    <figcaption data-t="homeHeroCaption">Praia do Pepê seen from the apartment</figcaption>
+  </figure>
+</section>
+<section class="red-homes" id="apartments" aria-labelledby="homes-title"><div class="wrap">
+  <p class="red-eyebrow" data-t="homesKicker">CHOOSE YOUR APARTMENT</p>
+  <h2 id="homes-title" class="red-heading" data-t="homesTitle">Find your place by the beach</h2>
+  <p class="red-section-lead" data-t="homesLead">Both are by Posto 2, with a full kitchen, space for up to four guests and a balcony overlooking the coast.</p>
+  <div class="property-grid">
+  <article class="property-card">
+  <a class="property-photo" href="./photos.html#beach-gallery" aria-label="Sea and Mountain View Pepe Beach Rio de Janeiro" data-aria="aptOneName"><img src="./assets/beach-and-mountains/06-terrace-seating.webp" alt="Lounge seating on the terrace with mountain views" data-alt="aptOneAlt" loading="lazy" decoding="async"></a>
+  <div class="property-copy"><p class="red-eyebrow" data-t="aptOneLabel">BEACH &amp; MOUNTAIN VIEWS</p><h3 data-t="aptOneName">Sea and Mountain View Pepe Beach Rio de Janeiro</h3>
+  <p class="property-description" data-t="aptOneDesc">A wraparound terrace with room for breakfast outdoors and a view from the beach to Pedra da Gávea.</p>
+  <ul class="property-facts"><li data-t="featGuests">Up to 4 guests</li><li data-t="featBed">1 bedroom</li><li data-t="featKitchen">Full kitchen</li></ul>
+  <div class="property-actions"><a href="https://www.airbnb.com/h/beach-and-mountains-rio" class="red-button red-primary" target="_blank" rel="noopener noreferrer" data-t="stayBook">Check dates on Airbnb ↗</a><a href="./photos.html#beach-gallery" class="red-button red-outline" data-t="stayPhotos">View photos</a></div></div>
+</article>
+  <article class="property-card">
+  <a class="property-photo" href="./photos.html#pepe-gallery" aria-label="Pepe Beach with panoramic ocean and mountain views" data-aria="aptTwoName"><img src="./assets/pepe-mar-e-montanhas/02-living-room.webp" alt="Open-plan living room and kitchen facing the balcony" data-alt="aptTwoAlt" loading="lazy" decoding="async"></a>
+  <div class="property-copy"><p class="red-eyebrow" data-t="aptTwoLabel">RENOVATED INTERIORS</p><h3 data-t="aptTwoName">Pepe Beach with panoramic ocean and mountain views</h3>
+  <p class="property-description" data-t="aptTwoDesc">A renovated apartment with an open-plan living area and a balcony looking out over the sea and mountains.</p>
+  <ul class="property-facts"><li data-t="featGuests">Up to 4 guests</li><li data-t="featBed">1 bedroom</li><li data-t="featKitchen">Full kitchen</li></ul>
+  <div class="property-actions"><a href="https://www.airbnb.com/h/pepe-mar-e-montnhas" class="red-button red-primary" target="_blank" rel="noopener noreferrer" data-t="stayBook">Check dates on Airbnb ↗</a><a href="./photos.html#pepe-gallery" class="red-button red-outline" data-t="stayPhotos">View photos</a></div></div>
+</article>
+  </div>
+
+    <div class="section-end"><a class="red-button red-outline section-return" href="#top" data-t="footerBack">Back to top ↑</a></div>
+</div></section>
+<section id="guest-reviews" class="rating-section" aria-labelledby="guest-reviews-heading"><div class="wrap rating-wrap">
+<div><p class="red-eyebrow" data-t="ratingsKicker">GUEST RATINGS</p><h2 id="guest-reviews-heading" class="red-heading" data-t="ratingsTitle">Guest ratings on Airbnb</h2><p class="red-section-lead" data-t="ratingsLead">Read the original guest reviews on each Airbnb listing.</p></div>
+<div class="rating-list">
+<article class="rating-item"><div><h3 data-t="aptOneName">Sea and Mountain View Pepe Beach Rio de Janeiro</h3><span data-t="reviewBeachScore">5.0 / 5 · 102 reviews</span></div><a class="inline-link" href="https://www.airbnb.com.br/rooms/813473997965382108?modal=REVIEWS" data-t="ratingsSee" target="_blank" rel="noopener noreferrer">Read on Airbnb ↗</a></article>
+<article class="rating-item"><div><h3 data-t="aptTwoName">Pepe Beach with panoramic ocean and mountain views</h3><span data-t="reviewPepeScore">5.0 / 5 · 4 reviews</span></div><a class="inline-link" href="https://www.airbnb.com.br/rooms/1796579183555378307?modal=REVIEWS" data-t="ratingsSee" target="_blank" rel="noopener noreferrer">Read on Airbnb ↗</a></article>
+<small data-t="reviewSourceDate">Airbnb ratings checked on 20 December 2026.</small>
+
+    <div class="section-end"><a class="red-button red-outline section-return" href="#top" data-t="footerBack">Back to top ↑</a></div>
+</div></div></section>
+<section class="red-guide-teaser wrap" aria-labelledby="guide-teaser-title">
+    <img src="./assets/pepe-mar-e-montanhas/08-ocean-panorama.webp" alt="View of the Rio waterfront from the apartment terrace" data-alt="guideTeaserAlt" loading="lazy" decoding="async">
+    <div><p class="red-eyebrow" data-t="guideTeaserKicker">WHEN YOU’RE READY TO EXPLORE</p>
+      <h2 id="guide-teaser-title" class="red-heading" data-t="guideTeaserTitle">Get to know the neighbourhood</h2>
+      <p class="red-section-lead" data-t="guideTeaserBody">Find our picks for food, beach activities, transport and day trips in one place.</p>
+      <a href="./guide.html" class="red-button red-outline" data-t="guideTeaserLink">Open the local guide ↗</a>
+
+    <div class="section-end"><a class="red-button red-outline section-return" href="#top" data-t="footerBack">Back to top ↑</a></div>
+    </div>
+</section>
+<section id="booking" class="red-booking wrap" aria-labelledby="booking-heading">
+  <h2 id="booking-heading" class="red-heading" data-t="menuBooking">How to book</h2>
+  <p class="red-section-lead" data-t="bookingLead">Choose an apartment to check dates and prices. You’ll complete your reservation on Airbnb.</p>
+  <div class="booking-listings">
+    <a class="booking-listing" href="https://www.airbnb.com/h/beach-and-mountains-rio" target="_blank" rel="noopener noreferrer"><span data-t="aptOneName">Sea and Mountain View Pepe Beach Rio de Janeiro</span><span class="booking-airbnb"><span data-t="bookingCta">Check dates on Airbnb</span> <span aria-hidden="true">↗</span></span></a>
+    <a class="booking-listing" href="https://www.airbnb.com/h/pepe-mar-e-montnhas" target="_blank" rel="noopener noreferrer"><span data-t="aptTwoName">Pepe Beach with panoramic ocean and mountain views</span><span class="booking-airbnb"><span data-t="bookingCta">Check dates on Airbnb</span> <span aria-hidden="true">↗</span></span></a>
+  </div>
+  <div class="section-end"><a class="red-button red-outline section-return" href="#top" data-t="footerBack">Back to top ↑</a></div>
+</section>
+</main>
+<footer class="red-footer"><div class="wrap red-footer-inner"><div><a class="brand footer-brand" href="./index.html" aria-label="Rio Stays"><span class="brand-mark" aria-hidden="true">✳</span>rio<span>stays</span><b>.</b></a><p data-t="footerNote">Two apartments on Praia do Pepê, Rio de Janeiro.</p></div>
+  <nav class="footer-links" aria-label="Rio Stays"><a href="./index.html#apartments" data-t="topApartments">Apartments</a><a href="./index.html#guest-reviews" data-t="topReviews">Reviews</a><a href="./guide.html" data-t="topGuide">Local guide</a><a href="#top" data-t="footerBack">Back to top ↑</a></nav>
+  <div class="red-footer-meta"><small data-t="footerBooking">All stays are booked through Airbnb.</small><small>© <span id="year"></span> Rio Stays</small></div>
+</div></footer>
+</body></html>
